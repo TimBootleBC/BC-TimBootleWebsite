@@ -4,6 +4,8 @@
     "gardens",
     "history",
     "museum",
+    "scenic-drive",
+    "lighthouse",
     "coastal",
     "walking-tour",
     "driving-tour",
@@ -20,6 +22,8 @@
     "gardens": "Gardens",
     "history": "History",
     "museum": "Museum",
+    "scenic-drive": "Scenic drive",
+    "lighthouse": "Lighthouse",
     "coastal": "Coastal",
     "walking-tour": "Walking tour",
     "driving-tour": "Driving tour",
@@ -380,6 +384,17 @@
       "slug": "touro-synagogue-and-fort-adams"
     },
     "33": {
+      "title": "Newport Mansions: The Breakers, Marble House & The Elms",
+      "tags": [
+        "history",
+        "museum",
+        "gardens",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "newport-mansions-the-breakers-marble-house-and-the-elms"
+    },
+    "34": {
       "title": "Mystic Seaport Museum",
       "tags": [
         "history",
@@ -390,7 +405,7 @@
       ],
       "slug": "mystic-seaport-museum"
     },
-    "34": {
+    "35": {
       "title": "Submarine Force Museum & Fort Griswold Battlefield",
       "tags": [
         "history",
@@ -401,8 +416,8 @@
       ],
       "slug": "submarine-force-museum-and-fort-griswold-battlefield"
     },
-    "35": {
-      "title": "Pilgrim Monument & Provincetown Museum",
+    "36": {
+      "title": "Pilgrim Monument, Provincetown Museum & Highland House Museum",
       "tags": [
         "history",
         "pilgrim",
@@ -410,20 +425,21 @@
         "coastal",
         "overnight"
       ],
-      "slug": "pilgrim-monument-and-provincetown-museum"
+      "slug": "pilgrim-monument-provincetown-museum-and-highland-house-museum"
     },
-    "36": {
-      "title": "Strawbery Banke Museum",
+    "37": {
+      "title": "Strawbery Banke Museum, Moffatt-Ladd House & USS Albacore",
       "tags": [
         "history",
+        "colonial",
         "museum",
         "gardens",
         "walking-tour",
         "overnight"
       ],
-      "slug": "strawbery-banke-museum"
+      "slug": "strawbery-banke-museum-moffatt-ladd-house-and-uss-albacore"
     },
-    "37": {
+    "38": {
       "title": "Springfield Armory National Historic Site",
       "tags": [
         "history",
@@ -432,7 +448,7 @@
       ],
       "slug": "springfield-armory-national-historic-site"
     },
-    "38": {
+    "39": {
       "title": "Historic Deerfield",
       "tags": [
         "history",
@@ -442,7 +458,7 @@
       ],
       "slug": "historic-deerfield"
     },
-    "39": {
+    "40": {
       "title": "Old Sturbridge Village",
       "tags": [
         "history",
@@ -451,6 +467,217 @@
         "overnight"
       ],
       "slug": "old-sturbridge-village"
+    },
+    "41": {
+      "title": "Mark Twain House, Stowe Center & Old State House",
+      "tags": [
+        "history",
+        "museum",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "mark-twain-house-stowe-center-and-old-state-house"
+    },
+    "42": {
+      "title": "Hancock Shaker Village, The Mount & Norman Rockwell Museum",
+      "tags": [
+        "history",
+        "museum",
+        "gardens",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "hancock-shaker-village-the-mount-and-norman-rockwell-museum"
+    },
+    "43": {
+      "title": "FDR Home, FDR Library & Val-Kill",
+      "tags": [
+        "history",
+        "presidential",
+        "museum",
+        "gardens",
+        "overnight"
+      ],
+      "slug": "fdr-home-fdr-library-and-val-kill"
+    },
+    "44": {
+      "title": "West Point Museum & Vanderbilt Mansion",
+      "tags": [
+        "history",
+        "museum",
+        "gardens",
+        "overnight"
+      ],
+      "slug": "west-point-museum-and-vanderbilt-mansion"
+    },
+    "45": {
+      "title": "Saratoga National Historical Park, Schuyler House & Saratoga Monument",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "driving-tour",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "saratoga-national-historical-park-schuyler-house-and-saratoga-monument"
+    },
+    "46": {
+      "title": "Bennington Battle Monument & Bennington Museum",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "museum",
+        "overnight"
+      ],
+      "slug": "bennington-battle-monument-and-bennington-museum"
+    },
+    "47": {
+      "title": "Hildene, The Lincoln Family Home",
+      "tags": [
+        "history",
+        "presidential",
+        "gardens",
+        "hiking",
+        "overnight"
+      ],
+      "slug": "hildene-the-lincoln-family-home"
+    },
+    "48": {
+      "title": "Saint-Gaudens, Marsh-Billings-Rockefeller & Billings Farm",
+      "tags": [
+        "history",
+        "museum",
+        "gardens",
+        "hiking",
+        "overnight"
+      ],
+      "slug": "saint-gaudens-marsh-billings-rockefeller-and-billings-farm"
+    },
+    "49": {
+      "title": "Fort Ticonderoga & Mount Independence",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "museum",
+        "hiking",
+        "overnight"
+      ],
+      "slug": "fort-ticonderoga-and-mount-independence"
+    },
+    "50": {
+      "title": "Shelburne Museum & Ethan Allen Homestead",
+      "tags": [
+        "history",
+        "museum",
+        "maritime",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "shelburne-museum-and-ethan-allen-homestead"
+    },
+    "51": {
+      "title": "Fort McClary, Old York & Nubble Light",
+      "tags": [
+        "history",
+        "colonial",
+        "revolutionary-war",
+        "lighthouse",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "fort-mcclary-old-york-and-nubble-light"
+    },
+    "52": {
+      "title": "Seashore Trolley Museum & Brick Store Museum",
+      "tags": [
+        "history",
+        "museum",
+        "maritime",
+        "overnight"
+      ],
+      "slug": "seashore-trolley-museum-and-brick-store-museum"
+    },
+    "53": {
+      "title": "Victoria Mansion, Longfellow House, Portland Observatory & Portland Head Light",
+      "tags": [
+        "history",
+        "museum",
+        "lighthouse",
+        "coastal",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "victoria-mansion-longfellow-house-portland-observatory-and-portland-head-light"
+    },
+    "54": {
+      "title": "Maine Maritime Museum, Chamberlain Museum & Popham",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "maine-maritime-museum-chamberlain-museum-and-popham"
+    },
+    "55": {
+      "title": "Fort Knox, Penobscot Narrows Observatory & Castine",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "museum",
+        "coastal",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "fort-knox-penobscot-narrows-observatory-and-castine"
+    },
+    "56": {
+      "title": "Acadia National Park, Abbe Museum & Bass Harbor Head Light",
+      "tags": [
+        "history",
+        "museum",
+        "lighthouse",
+        "scenic-drive",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "acadia-national-park-abbe-museum-and-bass-harbor-head-light"
+    },
+    "57": {
+      "title": "Quoddy Head State Park & Lubec",
+      "tags": [
+        "history",
+        "lighthouse",
+        "museum",
+        "coastal",
+        "hiking",
+        "overnight"
+      ],
+      "slug": "quoddy-head-state-park-and-lubec"
+    },
+    "58": {
+      "title": "Roosevelt Campobello International Park",
+      "tags": [
+        "history",
+        "presidential",
+        "hiking",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "roosevelt-campobello-international-park"
+    },
+    "59": {
+      "title": "Eastport Historic Sites",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "museum",
+        "coastal",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "eastport-historic-sites"
     }
   }
 }

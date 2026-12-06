@@ -569,6 +569,35 @@
   ],
   "33": [
     {
+      "name": "The Breakers",
+      "address": "44 Ochre Point Avenue, Newport, RI 02840",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=The+Breakers%2C+44+Ochre+Point+Avenue%2C+Newport%2C+RI+02840",
+      "label": "The Breakers — 44 Ochre Point Avenue, Newport, RI 02840",
+      "learn_more": "https://www.newportmansions.org/mansions/the-breakers/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Marble House",
+      "address": "596 Bellevue Avenue, Newport, RI 02840",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Marble+House%2C+596+Bellevue+Avenue%2C+Newport%2C+RI+02840",
+      "label": "Marble House — 596 Bellevue Avenue, Newport, RI 02840",
+      "learn_more": "https://www.newportmansions.org/mansions/marble-house/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "The Elms",
+      "address": "367 Bellevue Avenue, Newport, RI 02840",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=The+Elms%2C+367+Bellevue+Avenue%2C+Newport%2C+RI+02840",
+      "label": "The Elms — 367 Bellevue Avenue, Newport, RI 02840",
+      "learn_more": "https://www.newportmansions.org/mansions-and-gardens/theelms/",
+      "learn_more_source": "official"
+    }
+  ],
+  "34": [
+    {
       "name": "Mystic Seaport Museum",
       "address": "75 Greenmanville Avenue, Mystic, CT 06355",
       "kind": "street",
@@ -578,7 +607,7 @@
       "learn_more_source": "official"
     }
   ],
-  "34": [
+  "35": [
     {
       "name": "Submarine Force Museum (USS Nautilus)",
       "address": "1 Crystal Lake Road, Groton, CT 06340",
@@ -598,7 +627,7 @@
       "learn_more_source": "official"
     }
   ],
-  "35": [
+  "36": [
     {
       "name": "Pilgrim Monument & Provincetown Museum",
       "address": "1 High Pole Hill Road, Provincetown, MA 02657",
@@ -607,9 +636,18 @@
       "label": "Pilgrim Monument & Provincetown Museum — 1 High Pole Hill Road, Provincetown, MA 02657",
       "learn_more": "https://www.pilgrim-monument.org/",
       "learn_more_source": "official"
+    },
+    {
+      "name": "Highland House Museum",
+      "address": "6 Highland Light Road, North Truro, MA 02652",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Highland+House+Museum%2C+6+Highland+Light+Road%2C+North+Truro%2C+MA+02652",
+      "label": "Highland House Museum — 6 Highland Light Road, North Truro, MA 02652",
+      "learn_more": "https://trurohistoricalsociety.org/",
+      "learn_more_source": "official"
     }
   ],
-  "36": [
+  "37": [
     {
       "name": "Strawbery Banke Museum",
       "address": "14 Hancock Street, Portsmouth, NH 03801",
@@ -618,9 +656,27 @@
       "label": "Strawbery Banke Museum — 14 Hancock Street, Portsmouth, NH 03801",
       "learn_more": "https://www.strawberybanke.org/",
       "learn_more_source": "official"
+    },
+    {
+      "name": "Moffatt-Ladd House & Garden",
+      "address": "154 Market Street, Portsmouth, NH 03801",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Moffatt-Ladd+House+%26+Garden%2C+154+Market+Street%2C+Portsmouth%2C+NH+03801",
+      "label": "Moffatt-Ladd House & Garden — 154 Market Street, Portsmouth, NH 03801",
+      "learn_more": "https://moffattladd.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "USS Albacore (Albacore Park)",
+      "address": "569 Submarine Way, Portsmouth, NH 03801",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=USS+Albacore+%28Albacore+Park%29%2C+569+Submarine+Way%2C+Portsmouth%2C+NH+03801",
+      "label": "USS Albacore (Albacore Park) — 569 Submarine Way, Portsmouth, NH 03801",
+      "learn_more": "https://www.ussalbacore.org/",
+      "learn_more_source": "official"
     }
   ],
-  "37": [
+  "38": [
     {
       "name": "Springfield Armory National Historic Site",
       "address": "1 Armory Square, Springfield, MA 01105",
@@ -631,7 +687,7 @@
       "learn_more_source": "official"
     }
   ],
-  "38": [
+  "39": [
     {
       "name": "Historic Deerfield",
       "address": "84 Old Main Street, Deerfield, MA 01342",
@@ -642,7 +698,7 @@
       "learn_more_source": "official"
     }
   ],
-  "39": [
+  "40": [
     {
       "name": "Old Sturbridge Village",
       "address": "1 Old Sturbridge Village Road, Sturbridge, MA 01566",
@@ -650,6 +706,485 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Old+Sturbridge+Village%2C+1+Old+Sturbridge+Village+Road%2C+Sturbridge%2C+MA+01566",
       "label": "Old Sturbridge Village — 1 Old Sturbridge Village Road, Sturbridge, MA 01566",
       "learn_more": "https://www.osv.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "41": [
+    {
+      "name": "Mark Twain House & Museum",
+      "address": "351 Farmington Avenue, Hartford, CT 06105",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mark+Twain+House+%26+Museum%2C+351+Farmington+Avenue%2C+Hartford%2C+CT+06105",
+      "label": "Mark Twain House & Museum — 351 Farmington Avenue, Hartford, CT 06105",
+      "learn_more": "https://marktwainhouse.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Stowe Center (Harriet Beecher Stowe House)",
+      "address": "77 Forest Street, Hartford, CT 06105",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Stowe+Center+%28Harriet+Beecher+Stowe+House%29%2C+77+Forest+Street%2C+Hartford%2C+CT+06105",
+      "label": "Stowe Center (Harriet Beecher Stowe House) — 77 Forest Street, Hartford, CT 06105",
+      "learn_more": "https://stowecenter.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Old State House",
+      "address": "800 Main Street, Hartford, CT 06103",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old+State+House%2C+800+Main+Street%2C+Hartford%2C+CT+06103",
+      "label": "Old State House — 800 Main Street, Hartford, CT 06103",
+      "learn_more": "https://osh.wp.cga.ct.gov/",
+      "learn_more_source": "official"
+    }
+  ],
+  "42": [
+    {
+      "name": "Hancock Shaker Village",
+      "address": "1843 West Housatonic Street, Pittsfield, MA 01201",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hancock+Shaker+Village%2C+1843+West+Housatonic+Street%2C+Pittsfield%2C+MA+01201",
+      "label": "Hancock Shaker Village — 1843 West Housatonic Street, Pittsfield, MA 01201",
+      "learn_more": "https://hancockshakervillage.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "The Mount (Edith Wharton’s Home)",
+      "address": "2 Plunkett Street, Lenox, MA 01240",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=The+Mount+%28Edith+Wharton%E2%80%99s+Home%29%2C+2+Plunkett+Street%2C+Lenox%2C+MA+01240",
+      "label": "The Mount (Edith Wharton’s Home) — 2 Plunkett Street, Lenox, MA 01240",
+      "learn_more": "https://www.edithwharton.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Norman Rockwell Museum",
+      "address": "9 Glendale Road, Stockbridge, MA 01262",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Norman+Rockwell+Museum%2C+9+Glendale+Road%2C+Stockbridge%2C+MA+01262",
+      "label": "Norman Rockwell Museum — 9 Glendale Road, Stockbridge, MA 01262",
+      "learn_more": "https://www.nrm.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "43": [
+    {
+      "name": "Home of Franklin D. Roosevelt National Historic Site",
+      "address": "4097 Albany Post Road, Hyde Park, NY 12538",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Home+of+Franklin+D.+Roosevelt+National+Historic+Site%2C+4097+Albany+Post+Road%2C+Hyde+Park%2C+NY+12538",
+      "label": "Home of Franklin D. Roosevelt National Historic Site — 4097 Albany Post Road, Hyde Park, NY 12538",
+      "learn_more": "https://www.nps.gov/hofr/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Franklin D. Roosevelt Presidential Library and Museum",
+      "address": "4079 Albany Post Road, Hyde Park, NY 12538",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Franklin+D.+Roosevelt+Presidential+Library+and+Museum%2C+4079+Albany+Post+Road%2C+Hyde+Park%2C+NY+12538",
+      "label": "Franklin D. Roosevelt Presidential Library and Museum — 4079 Albany Post Road, Hyde Park, NY 12538",
+      "learn_more": "https://www.fdrlibrary.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Eleanor Roosevelt National Historic Site (Val-Kill)",
+      "address": "54 Valkill Park Road, Hyde Park, NY 12538",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Eleanor+Roosevelt+National+Historic+Site+%28Val-Kill%29%2C+54+Valkill+Park+Road%2C+Hyde+Park%2C+NY+12538",
+      "label": "Eleanor Roosevelt National Historic Site (Val-Kill) — 54 Valkill Park Road, Hyde Park, NY 12538",
+      "learn_more": "https://www.nps.gov/elro/",
+      "learn_more_source": "official"
+    }
+  ],
+  "44": [
+    {
+      "name": "West Point Museum",
+      "address": "2110 New South Post Road, West Point, NY 10996",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=West+Point+Museum%2C+2110+New+South+Post+Road%2C+West+Point%2C+NY+10996",
+      "label": "West Point Museum — 2110 New South Post Road, West Point, NY 10996",
+      "learn_more": "https://history.army.mil/Army-Museum-Enterprise/Find-an-Army-Museum/West-Point-Museum/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Vanderbilt Mansion National Historic Site",
+      "address": "119 Vanderbilt Park Road, Hyde Park, NY 12538",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Vanderbilt+Mansion+National+Historic+Site%2C+119+Vanderbilt+Park+Road%2C+Hyde+Park%2C+NY+12538",
+      "label": "Vanderbilt Mansion National Historic Site — 119 Vanderbilt Park Road, Hyde Park, NY 12538",
+      "learn_more": "https://www.nps.gov/vama/",
+      "learn_more_source": "official"
+    }
+  ],
+  "45": [
+    {
+      "name": "Saratoga National Historical Park",
+      "address": "648 Route 32, Stillwater, NY 12170",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Saratoga+National+Historical+Park%2C+648+Route+32%2C+Stillwater%2C+NY+12170",
+      "label": "Saratoga National Historical Park — 648 Route 32, Stillwater, NY 12170",
+      "learn_more": "https://www.nps.gov/sara/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Schuyler House (Saratoga National Historical Park)",
+      "address": "4 Broad Street, Schuylerville, NY 12871",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Schuyler+House+%28Saratoga+National+Historical+Park%29%2C+4+Broad+Street%2C+Schuylerville%2C+NY+12871",
+      "label": "Schuyler House (Saratoga National Historical Park) — 4 Broad Street, Schuylerville, NY 12871",
+      "learn_more": "https://www.nps.gov/sara/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Saratoga Monument",
+      "address": "1 Burgoyne Street, Schuylerville, NY 12871",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Saratoga+Monument%2C+1+Burgoyne+Street%2C+Schuylerville%2C+NY+12871",
+      "label": "Saratoga Monument — 1 Burgoyne Street, Schuylerville, NY 12871",
+      "learn_more": "https://www.nps.gov/sara/",
+      "learn_more_source": "official"
+    }
+  ],
+  "46": [
+    {
+      "name": "Bennington Battle Monument",
+      "address": "15 Monument Circle, Bennington, VT 05201",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bennington+Battle+Monument%2C+15+Monument+Circle%2C+Bennington%2C+VT+05201",
+      "label": "Bennington Battle Monument — 15 Monument Circle, Bennington, VT 05201",
+      "learn_more": "https://historicsites.vermont.gov/bennington-monument",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Bennington Museum",
+      "address": "75 Main Street, Bennington, VT 05201",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bennington+Museum%2C+75+Main+Street%2C+Bennington%2C+VT+05201",
+      "label": "Bennington Museum — 75 Main Street, Bennington, VT 05201",
+      "learn_more": "https://benningtonmuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "47": [
+    {
+      "name": "Hildene, The Lincoln Family Home",
+      "address": "1005 Hildene Road, Manchester, VT 05254",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hildene%2C+The+Lincoln+Family+Home%2C+1005+Hildene+Road%2C+Manchester%2C+VT+05254",
+      "label": "Hildene, The Lincoln Family Home — 1005 Hildene Road, Manchester, VT 05254",
+      "learn_more": "https://www.hildene.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "48": [
+    {
+      "name": "Saint-Gaudens National Historical Park",
+      "address": "139 Saint-Gaudens Road, Cornish, NH 03745",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Saint-Gaudens+National+Historical+Park%2C+139+Saint-Gaudens+Road%2C+Cornish%2C+NH+03745",
+      "label": "Saint-Gaudens National Historical Park — 139 Saint-Gaudens Road, Cornish, NH 03745",
+      "learn_more": "https://www.nps.gov/saga/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Marsh-Billings-Rockefeller National Historical Park",
+      "address": "54 Elm Street, Woodstock, VT 05091",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Marsh-Billings-Rockefeller+National+Historical+Park%2C+54+Elm+Street%2C+Woodstock%2C+VT+05091",
+      "label": "Marsh-Billings-Rockefeller National Historical Park — 54 Elm Street, Woodstock, VT 05091",
+      "learn_more": "https://www.nps.gov/mabi/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Billings Farm & Museum",
+      "address": "69 Old River Road, Woodstock, VT 05091",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Billings+Farm+%26+Museum%2C+69+Old+River+Road%2C+Woodstock%2C+VT+05091",
+      "label": "Billings Farm & Museum — 69 Old River Road, Woodstock, VT 05091",
+      "learn_more": "https://billingsfarm.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "49": [
+    {
+      "name": "Fort Ticonderoga",
+      "address": "102 Fort Ti Road, Ticonderoga, NY 12883",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+Ticonderoga%2C+102+Fort+Ti+Road%2C+Ticonderoga%2C+NY+12883",
+      "label": "Fort Ticonderoga — 102 Fort Ti Road, Ticonderoga, NY 12883",
+      "learn_more": "https://www.fortticonderoga.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Mount Independence State Historic Site",
+      "address": "497 Mount Independence Road, Orwell, VT 05760",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mount+Independence+State+Historic+Site%2C+497+Mount+Independence+Road%2C+Orwell%2C+VT+05760",
+      "label": "Mount Independence State Historic Site — 497 Mount Independence Road, Orwell, VT 05760",
+      "learn_more": "https://historicsites.vermont.gov/mount-independence",
+      "learn_more_source": "official"
+    }
+  ],
+  "50": [
+    {
+      "name": "Shelburne Museum",
+      "address": "6000 Shelburne Road, Shelburne, VT 05482",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Shelburne+Museum%2C+6000+Shelburne+Road%2C+Shelburne%2C+VT+05482",
+      "label": "Shelburne Museum — 6000 Shelburne Road, Shelburne, VT 05482",
+      "learn_more": "https://shelburnemuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Ethan Allen Homestead Museum",
+      "address": "1 Ethan Allen Homestead, Burlington, VT 05408",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Ethan+Allen+Homestead+Museum%2C+1+Ethan+Allen+Homestead%2C+Burlington%2C+VT+05408",
+      "label": "Ethan Allen Homestead Museum — 1 Ethan Allen Homestead, Burlington, VT 05408",
+      "learn_more": "https://www.ethanallenhomestead.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "51": [
+    {
+      "name": "Fort McClary State Historic Site",
+      "address": "Pepperrell Road, Kittery Point, ME 03905",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+McClary+State+Historic+Site%2C+Pepperrell+Road%2C+Kittery+Point%2C+ME+03905",
+      "label": "Fort McClary State Historic Site — Pepperrell Road, Kittery Point, ME 03905",
+      "learn_more": "https://www.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=38",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Old York Historical Society",
+      "address": "140 Lindsay Road, York, ME 03909",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old+York+Historical+Society%2C+140+Lindsay+Road%2C+York%2C+ME+03909",
+      "label": "Old York Historical Society — 140 Lindsay Road, York, ME 03909",
+      "learn_more": "https://oldyork.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Nubble Light (Cape Neddick Light Station)",
+      "address": "11 Sohier Park Road, York, ME 03909",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Nubble+Light+%28Cape+Neddick+Light+Station%29%2C+11+Sohier+Park+Road%2C+York%2C+ME+03909",
+      "label": "Nubble Light (Cape Neddick Light Station) — 11 Sohier Park Road, York, ME 03909",
+      "learn_more": "https://www.yorkparksandrec.org/nubble-light-house",
+      "learn_more_source": "official"
+    }
+  ],
+  "52": [
+    {
+      "name": "Seashore Trolley Museum",
+      "address": "195 Log Cabin Road, Kennebunkport, ME 04046",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Seashore+Trolley+Museum%2C+195+Log+Cabin+Road%2C+Kennebunkport%2C+ME+04046",
+      "label": "Seashore Trolley Museum — 195 Log Cabin Road, Kennebunkport, ME 04046",
+      "learn_more": "https://www.trolleymuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Brick Store Museum",
+      "address": "117 Main Street, Kennebunk, ME 04043",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Brick+Store+Museum%2C+117+Main+Street%2C+Kennebunk%2C+ME+04043",
+      "label": "Brick Store Museum — 117 Main Street, Kennebunk, ME 04043",
+      "learn_more": "https://www.brickstoremuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "53": [
+    {
+      "name": "Victoria Mansion",
+      "address": "109 Danforth Street, Portland, ME 04101",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Victoria+Mansion%2C+109+Danforth+Street%2C+Portland%2C+ME+04101",
+      "label": "Victoria Mansion — 109 Danforth Street, Portland, ME 04101",
+      "learn_more": "https://victoriamansion.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Wadsworth-Longfellow House",
+      "address": "489 Congress Street, Portland, ME 04101",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Wadsworth-Longfellow+House%2C+489+Congress+Street%2C+Portland%2C+ME+04101",
+      "label": "Wadsworth-Longfellow House — 489 Congress Street, Portland, ME 04101",
+      "learn_more": "https://www.mainehistory.org/plan-your-visit/wadsworth-longfellow-house/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Portland Observatory",
+      "address": "138 Congress Street, Portland, ME 04101",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Portland+Observatory%2C+138+Congress+Street%2C+Portland%2C+ME+04101",
+      "label": "Portland Observatory — 138 Congress Street, Portland, ME 04101",
+      "learn_more": "https://www.portlandlandmarks.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Portland Head Light",
+      "address": "1000 Shore Road, Cape Elizabeth, ME 04107",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Portland+Head+Light%2C+1000+Shore+Road%2C+Cape+Elizabeth%2C+ME+04107",
+      "label": "Portland Head Light — 1000 Shore Road, Cape Elizabeth, ME 04107",
+      "learn_more": "https://www.portlandheadlight.com/",
+      "learn_more_source": "official"
+    }
+  ],
+  "54": [
+    {
+      "name": "Maine Maritime Museum",
+      "address": "243 Washington Street, Bath, ME 04530",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Maine+Maritime+Museum%2C+243+Washington+Street%2C+Bath%2C+ME+04530",
+      "label": "Maine Maritime Museum — 243 Washington Street, Bath, ME 04530",
+      "learn_more": "https://www.mainemaritimemuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Joshua L. Chamberlain Museum",
+      "address": "226 Maine Street, Brunswick, ME 04011",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Joshua+L.+Chamberlain+Museum%2C+226+Maine+Street%2C+Brunswick%2C+ME+04011",
+      "label": "Joshua L. Chamberlain Museum — 226 Maine Street, Brunswick, ME 04011",
+      "learn_more": "https://www.pejepscothistorical.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Fort Popham Historic Site",
+      "address": "219 Popham Road, Phippsburg, ME 04562",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+Popham+Historic+Site%2C+219+Popham+Road%2C+Phippsburg%2C+ME+04562",
+      "label": "Fort Popham Historic Site — 219 Popham Road, Phippsburg, ME 04562",
+      "learn_more": "https://www.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=40",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Popham Colony Historic Site (1607)",
+      "address": "33 Fort Baldwin Road, Phippsburg, ME 04562",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Popham+Colony+Historic+Site+%281607%29%2C+33+Fort+Baldwin+Road%2C+Phippsburg%2C+ME+04562",
+      "label": "Popham Colony Historic Site (1607) — 33 Fort Baldwin Road, Phippsburg, ME 04562",
+      "learn_more": "https://www3.maine.gov/dacf/parks/discover_history_explore_nature/history/popham_colony/index.shtml",
+      "learn_more_source": "official"
+    }
+  ],
+  "55": [
+    {
+      "name": "Fort Knox State Historic Site & Penobscot Narrows Observatory",
+      "address": "711 Fort Knox Road, Prospect, ME 04981",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+Knox+State+Historic+Site+%26+Penobscot+Narrows+Observatory%2C+711+Fort+Knox+Road%2C+Prospect%2C+ME+04981",
+      "label": "Fort Knox State Historic Site & Penobscot Narrows Observatory — 711 Fort Knox Road, Prospect, ME 04981",
+      "learn_more": "https://www.fortknoxmaine.com/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Wilson Museum",
+      "address": "120 Perkins Street, Castine, ME 04421",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Wilson+Museum%2C+120+Perkins+Street%2C+Castine%2C+ME+04421",
+      "label": "Wilson Museum — 120 Perkins Street, Castine, ME 04421",
+      "learn_more": "https://www.wilsonmuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Castine Historical Society",
+      "address": "17 School Street, Castine, ME 04421",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Castine+Historical+Society%2C+17+School+Street%2C+Castine%2C+ME+04421",
+      "label": "Castine Historical Society — 17 School Street, Castine, ME 04421",
+      "learn_more": "https://castinehistoricalsociety.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "56": [
+    {
+      "name": "Acadia National Park – Hulls Cove Visitor Center",
+      "address": "25 Visitor Center Road, Bar Harbor, ME 04609",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Acadia+National+Park+%E2%80%93+Hulls+Cove+Visitor+Center%2C+25+Visitor+Center+Road%2C+Bar+Harbor%2C+ME+04609",
+      "label": "Acadia National Park – Hulls Cove Visitor Center — 25 Visitor Center Road, Bar Harbor, ME 04609",
+      "learn_more": "https://www.nps.gov/acad/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Abbe Museum",
+      "address": "26 Mount Desert Street, Bar Harbor, ME 04609",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Abbe+Museum%2C+26+Mount+Desert+Street%2C+Bar+Harbor%2C+ME+04609",
+      "label": "Abbe Museum — 26 Mount Desert Street, Bar Harbor, ME 04609",
+      "learn_more": "https://abbemuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Bass Harbor Head Light Station",
+      "address": "Lighthouse Road, Bass Harbor, ME 04653",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bass+Harbor+Head+Light+Station%2C+Lighthouse+Road%2C+Bass+Harbor%2C+ME+04653",
+      "label": "Bass Harbor Head Light Station — Lighthouse Road, Bass Harbor, ME 04653",
+      "learn_more": "https://www.nps.gov/places/bass-harbor-head-light-station.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "57": [
+    {
+      "name": "Lubec Historical Society & Museum",
+      "address": "135 Main Street, Lubec, ME 04652",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Lubec+Historical+Society+%26+Museum%2C+135+Main+Street%2C+Lubec%2C+ME+04652",
+      "label": "Lubec Historical Society & Museum — 135 Main Street, Lubec, ME 04652",
+      "learn_more": "https://lubechistoricalsociety.com/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "McCurdy Smokehouse Museum",
+      "address": "50 Water Street, Lubec, ME 04652",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=McCurdy+Smokehouse+Museum%2C+50+Water+Street%2C+Lubec%2C+ME+04652",
+      "label": "McCurdy Smokehouse Museum — 50 Water Street, Lubec, ME 04652",
+      "learn_more": "https://www.visitlubecmaine.com/art-culture/historic-sites-museums.php",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "West Quoddy Head Light (Quoddy Head State Park)",
+      "address": "973 South Lubec Road, Lubec, ME 04652",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=West+Quoddy+Head+Light+%28Quoddy+Head+State+Park%29%2C+973+South+Lubec+Road%2C+Lubec%2C+ME+04652",
+      "label": "West Quoddy Head Light (Quoddy Head State Park) — 973 South Lubec Road, Lubec, ME 04652",
+      "learn_more": "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=10",
+      "learn_more_source": "official"
+    }
+  ],
+  "58": [
+    {
+      "name": "Roosevelt Campobello International Park (Canada; passport required)",
+      "address": "459 Route 774, Welshpool, NB E5E 1A4, Canada",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Roosevelt+Campobello+International+Park+%28Canada%3B+passport+required%29%2C+459+Route+774%2C+Welshpool%2C+NB+E5E+1A4%2C+Canada",
+      "label": "Roosevelt Campobello International Park (Canada; passport required) — 459 Route 774, Welshpool, NB E5E 1A4, Canada",
+      "learn_more": "https://www.rooseveltcampobello.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "59": [
+    {
+      "name": "Barracks Museum (Border Historical Society)",
+      "address": "74 Washington Street, Eastport, ME 04631",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Barracks+Museum+%28Border+Historical+Society%29%2C+74+Washington+Street%2C+Eastport%2C+ME+04631",
+      "label": "Barracks Museum (Border Historical Society) — 74 Washington Street, Eastport, ME 04631",
+      "learn_more": "https://borderhistoricalsocietyeastport.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Quoddy Crafts and Visitor Center (Border Historical Society)",
+      "address": "72 Water Street, Eastport, ME 04631",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Quoddy+Crafts+and+Visitor+Center+%28Border+Historical+Society%29%2C+72+Water+Street%2C+Eastport%2C+ME+04631",
+      "label": "Quoddy Crafts and Visitor Center (Border Historical Society) — 72 Water Street, Eastport, ME 04631",
+      "learn_more": "https://borderhistoricalsocietyeastport.org/about",
       "learn_more_source": "official"
     }
   ]
