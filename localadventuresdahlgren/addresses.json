@@ -1,0 +1,549 @@
+{
+  "1": [
+    {
+      "name": "Caledon State Park",
+      "address": "11617 Caledon Road, King George, VA 22485",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Caledon+State+Park%2C+11617+Caledon+Road%2C+King+George%2C+VA+22485",
+      "label": "Caledon State Park — 11617 Caledon Road, King George, VA 22485",
+      "learn_more": "https://www.dcr.virginia.gov/state-parks/caledon",
+      "learn_more_source": "official"
+    }
+  ],
+  "2": [
+    {
+      "name": "Westmoreland State Park",
+      "address": "145 Cliff Road, Montross, VA 22520",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Westmoreland+State+Park%2C+145+Cliff+Road%2C+Montross%2C+VA+22520",
+      "label": "Westmoreland State Park — 145 Cliff Road, Montross, VA 22520",
+      "learn_more": "https://www.dcr.virginia.gov/state-parks/westmoreland",
+      "learn_more_source": "official"
+    }
+  ],
+  "3": [
+    {
+      "name": "Stratford Hall",
+      "address": "483 Great House Road, Stratford, VA 22558",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Stratford+Hall%2C+483+Great+House+Road%2C+Stratford%2C+VA+22558",
+      "label": "Stratford Hall — 483 Great House Road, Stratford, VA 22558",
+      "learn_more": "https://www.stratfordhall.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "4": [
+    {
+      "name": "George Washington Birthplace National Monument",
+      "address": "1732 Popes Creek Road, Colonial Beach, VA 22443",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=George+Washington+Birthplace+National+Monument%2C+1732+Popes+Creek+Road%2C+Colonial+Beach%2C+VA+22443",
+      "label": "George Washington Birthplace National Monument — 1732 Popes Creek Road, Colonial Beach, VA 22443",
+      "learn_more": "https://www.nps.gov/gewa/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "5": [
+    {
+      "name": "Historic Kenmore",
+      "address": "1201 Washington Avenue, Fredericksburg, VA 22401",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Historic+Kenmore%2C+1201+Washington+Avenue%2C+Fredericksburg%2C+VA+22401",
+      "label": "Historic Kenmore — 1201 Washington Avenue, Fredericksburg, VA 22401",
+      "learn_more": "https://kenmore.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Ferry Farm, George Washington's Boyhood Home",
+      "address": "268 George Washington Way, Fredericksburg, VA 22405",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Ferry+Farm%2C+George+Washington%27s+Boyhood+Home%2C+268+George+Washington+Way%2C+Fredericksburg%2C+VA+22405",
+      "label": "Ferry Farm, George Washington's Boyhood Home — 268 George Washington Way, Fredericksburg, VA 22405",
+      "learn_more": "https://kenmore.org/visit-george-washingtons-ferry-farm/",
+      "learn_more_source": "official"
+    }
+  ],
+  "6": [
+    {
+      "name": "Fredericksburg Battlefield Visitor Center",
+      "address": "1013 Lafayette Boulevard, Fredericksburg, VA 22401",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fredericksburg+Battlefield+Visitor+Center%2C+1013+Lafayette+Boulevard%2C+Fredericksburg%2C+VA+22401",
+      "label": "Fredericksburg Battlefield Visitor Center — 1013 Lafayette Boulevard, Fredericksburg, VA 22401",
+      "learn_more": "https://www.nps.gov/frsp/index.htm",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Chancellorsville Battlefield Visitor Center",
+      "address": "9001 Plank Road, Spotsylvania, VA 22553",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Chancellorsville+Battlefield+Visitor+Center%2C+9001+Plank+Road%2C+Spotsylvania%2C+VA+22553",
+      "label": "Chancellorsville Battlefield Visitor Center — 9001 Plank Road, Spotsylvania, VA 22553",
+      "learn_more": "https://www.nps.gov/frsp/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "7": [
+    {
+      "name": "Thomas Stone National Historic Site",
+      "address": "6655 Rose Hill Road, Port Tobacco, MD 20677",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Thomas+Stone+National+Historic+Site%2C+6655+Rose+Hill+Road%2C+Port+Tobacco%2C+MD+20677",
+      "label": "Thomas Stone National Historic Site — 6655 Rose Hill Road, Port Tobacco, MD 20677",
+      "learn_more": "https://www.nps.gov/thst/index.htm",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Mallows Bay Park",
+      "address": "1440 Wilson Landing Road, Nanjemoy, MD 20662",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mallows+Bay+Park%2C+1440+Wilson+Landing+Road%2C+Nanjemoy%2C+MD+20662",
+      "label": "Mallows Bay Park — 1440 Wilson Landing Road, Nanjemoy, MD 20662",
+      "learn_more": "https://sanctuaries.noaa.gov/mallows-potomac/",
+      "learn_more_source": "official"
+    }
+  ],
+  "8": [
+    {
+      "name": "Smallwood State Park",
+      "address": "2750 Sweden Point Road, Marbury, MD 20658",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Smallwood+State+Park%2C+2750+Sweden+Point+Road%2C+Marbury%2C+MD+20658",
+      "label": "Smallwood State Park — 2750 Sweden Point Road, Marbury, MD 20658",
+      "learn_more": "https://dnr.maryland.gov/publiclands/Pages/southern/smallwood.aspx",
+      "learn_more_source": "official"
+    }
+  ],
+  "9": [
+    {
+      "name": "Dr. Samuel A. Mudd House Museum",
+      "address": "3725 Dr. Samuel Mudd Road, Waldorf, MD 20601",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Dr.+Samuel+A.+Mudd+House+Museum%2C+3725+Dr.+Samuel+Mudd+Road%2C+Waldorf%2C+MD+20601",
+      "label": "Dr. Samuel A. Mudd House Museum — 3725 Dr. Samuel Mudd Road, Waldorf, MD 20601",
+      "learn_more": "https://drmudd.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "10": [
+    {
+      "name": "Piscataway Park and the National Colonial Farm",
+      "address": "3400 Bryan Point Road, Accokeek, MD 20607",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Piscataway+Park+and+the+National+Colonial+Farm%2C+3400+Bryan+Point+Road%2C+Accokeek%2C+MD+20607",
+      "label": "Piscataway Park and the National Colonial Farm — 3400 Bryan Point Road, Accokeek, MD 20607",
+      "learn_more": "https://www.nps.gov/pisc/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "11": [
+    {
+      "name": "Calvert Marine Museum",
+      "address": "14200 Solomons Island Road, Solomons, MD 20688",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Calvert+Marine+Museum%2C+14200+Solomons+Island+Road%2C+Solomons%2C+MD+20688",
+      "label": "Calvert Marine Museum — 14200 Solomons Island Road, Solomons, MD 20688",
+      "learn_more": "https://www.calvertmarinemuseum.com/",
+      "learn_more_source": "official"
+    }
+  ],
+  "12": [
+    {
+      "name": "Calvert Cliffs State Park",
+      "address": "10540 H G Trueman Road, Lusby, MD 20657",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Calvert+Cliffs+State+Park%2C+10540+H+G+Trueman+Road%2C+Lusby%2C+MD+20657",
+      "label": "Calvert Cliffs State Park — 10540 H G Trueman Road, Lusby, MD 20657",
+      "learn_more": "https://dnr.maryland.gov/publiclands/Pages/southern/calvertcliffs.aspx",
+      "learn_more_source": "official"
+    }
+  ],
+  "13": [
+    {
+      "name": "Historic St. Mary's City",
+      "address": "18751 Hogaboom Lane, St. Marys City, MD 20686",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Historic+St.+Mary%27s+City%2C+18751+Hogaboom+Lane%2C+St.+Marys+City%2C+MD+20686",
+      "label": "Historic St. Mary's City — 18751 Hogaboom Lane, St. Marys City, MD 20686",
+      "learn_more": "https://www.hsmcdigshistory.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "14": [
+    {
+      "name": "Point Lookout State Park",
+      "address": "11175 Point Lookout Road, Scotland, MD 20687",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Point+Lookout+State+Park%2C+11175+Point+Lookout+Road%2C+Scotland%2C+MD+20687",
+      "label": "Point Lookout State Park — 11175 Point Lookout Road, Scotland, MD 20687",
+      "learn_more": "https://dnr.maryland.gov/publiclands/Pages/southern/pointlookout.aspx",
+      "learn_more_source": "official"
+    }
+  ],
+  "15": [
+    {
+      "name": "Menokin",
+      "address": "4037 Menokin Road, Warsaw, VA 22572",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Menokin%2C+4037+Menokin+Road%2C+Warsaw%2C+VA+22572",
+      "label": "Menokin — 4037 Menokin Road, Warsaw, VA 22572",
+      "learn_more": "https://www.menokin.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "16": [
+    {
+      "name": "Prince William Forest Park",
+      "address": "18100 Park Headquarters Road, Triangle, VA 22172",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Prince+William+Forest+Park%2C+18100+Park+Headquarters+Road%2C+Triangle%2C+VA+22172",
+      "label": "Prince William Forest Park — 18100 Park Headquarters Road, Triangle, VA 22172",
+      "learn_more": "https://www.nps.gov/prwi/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "17": [
+    {
+      "name": "National Museum of the Marine Corps",
+      "address": "1775 Semper Fidelis Way, Triangle, VA 22172",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=National+Museum+of+the+Marine+Corps%2C+1775+Semper+Fidelis+Way%2C+Triangle%2C+VA+22172",
+      "label": "National Museum of the Marine Corps — 1775 Semper Fidelis Way, Triangle, VA 22172",
+      "learn_more": "https://www.usmcmuseum.com/",
+      "learn_more_source": "official"
+    }
+  ],
+  "18": [
+    {
+      "name": "Leesylvania State Park",
+      "address": "16236 Neabsco Road, Woodbridge, VA 22191",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Leesylvania+State+Park%2C+16236+Neabsco+Road%2C+Woodbridge%2C+VA+22191",
+      "label": "Leesylvania State Park — 16236 Neabsco Road, Woodbridge, VA 22191",
+      "learn_more": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+      "learn_more_source": "official"
+    }
+  ],
+  "19": [
+    {
+      "name": "Occoquan Bay National Wildlife Refuge",
+      "address": "14050 Dawson Beach Road, Woodbridge, VA 22191",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Occoquan+Bay+National+Wildlife+Refuge%2C+14050+Dawson+Beach+Road%2C+Woodbridge%2C+VA+22191",
+      "label": "Occoquan Bay National Wildlife Refuge — 14050 Dawson Beach Road, Woodbridge, VA 22191",
+      "learn_more": "https://www.fws.gov/refuge/occoquan-bay",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Occoquan Historic District",
+      "address": "Mill Street, Occoquan, VA 22125",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Occoquan+Historic+District%2C+Mill+Street%2C+Occoquan%2C+VA+22125",
+      "label": "Occoquan Historic District — Mill Street, Occoquan, VA 22125",
+      "learn_more": "https://www.occoquanva.gov/",
+      "learn_more_source": "official"
+    }
+  ],
+  "20": [
+    {
+      "name": "Gunston Hall",
+      "address": "10709 Gunston Road, Mason Neck, VA 22079",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Gunston+Hall%2C+10709+Gunston+Road%2C+Mason+Neck%2C+VA+22079",
+      "label": "Gunston Hall — 10709 Gunston Road, Mason Neck, VA 22079",
+      "learn_more": "https://www.gunstonhall.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "21": [
+    {
+      "name": "George Washington's Mount Vernon",
+      "address": "3200 Mount Vernon Memorial Highway, Mount Vernon, VA 22121",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=George+Washington%27s+Mount+Vernon%2C+3200+Mount+Vernon+Memorial+Highway%2C+Mount+Vernon%2C+VA+22121",
+      "label": "George Washington's Mount Vernon — 3200 Mount Vernon Memorial Highway, Mount Vernon, VA 22121",
+      "learn_more": "https://www.mountvernon.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "22": [
+    {
+      "name": "Lake Anna State Park",
+      "address": "6800 Lawyers Road, Spotsylvania, VA 22551",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Lake+Anna+State+Park%2C+6800+Lawyers+Road%2C+Spotsylvania%2C+VA+22551",
+      "label": "Lake Anna State Park — 6800 Lawyers Road, Spotsylvania, VA 22551",
+      "learn_more": "https://www.dcr.virginia.gov/state-parks/lake-anna",
+      "learn_more_source": "official"
+    }
+  ],
+  "23": [
+    {
+      "name": "Widewater State Park",
+      "address": "101 Widewater Park Road, Stafford, VA 22554",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Widewater+State+Park%2C+101+Widewater+Park+Road%2C+Stafford%2C+VA+22554",
+      "label": "Widewater State Park — 101 Widewater Park Road, Stafford, VA 22554",
+      "learn_more": "https://www.dcr.virginia.gov/state-parks/widewater",
+      "learn_more_source": "official"
+    }
+  ],
+  "24": [
+    {
+      "name": "Lincoln Memorial and the National Mall",
+      "address": "2 Lincoln Memorial Circle NW, Washington, DC 20002",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Lincoln+Memorial+and+the+National+Mall%2C+2+Lincoln+Memorial+Circle+NW%2C+Washington%2C+DC+20002",
+      "label": "Lincoln Memorial and the National Mall — 2 Lincoln Memorial Circle NW, Washington, DC 20002",
+      "learn_more": "https://www.nps.gov/nama/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "25": [
+    {
+      "name": "Torpedo Factory Art Center",
+      "address": "105 North Union Street, Alexandria, VA 22314",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Torpedo+Factory+Art+Center%2C+105+North+Union+Street%2C+Alexandria%2C+VA+22314",
+      "label": "Torpedo Factory Art Center — 105 North Union Street, Alexandria, VA 22314",
+      "learn_more": "https://torpedofactory.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "26": [
+    {
+      "name": "Virginia Museum of Fine Arts",
+      "address": "200 N Arthur Ashe Boulevard, Richmond, VA 23220",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Virginia+Museum+of+Fine+Arts%2C+200+N+Arthur+Ashe+Boulevard%2C+Richmond%2C+VA+23220",
+      "label": "Virginia Museum of Fine Arts — 200 N Arthur Ashe Boulevard, Richmond, VA 23220",
+      "learn_more": "https://www.vmfa.museum/",
+      "learn_more_source": "official"
+    }
+  ],
+  "27": [
+    {
+      "name": "Colonial Williamsburg Historic Area, Visitor Center",
+      "address": "101 Visitor Center Drive, Williamsburg, VA 23185",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Colonial+Williamsburg+Historic+Area%2C+Visitor+Center%2C+101+Visitor+Center+Drive%2C+Williamsburg%2C+VA+23185",
+      "label": "Colonial Williamsburg Historic Area, Visitor Center — 101 Visitor Center Drive, Williamsburg, VA 23185",
+      "learn_more": "https://www.colonialwilliamsburg.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "28": [
+    {
+      "name": "Historic Jamestowne",
+      "address": "1368 Colonial Parkway, Jamestown, VA 23081",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Historic+Jamestowne%2C+1368+Colonial+Parkway%2C+Jamestown%2C+VA+23081",
+      "label": "Historic Jamestowne — 1368 Colonial Parkway, Jamestown, VA 23081",
+      "learn_more": "https://www.nps.gov/jame/index.htm",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Jamestown Settlement",
+      "address": "2110 Jamestown Road, Williamsburg, VA 23185",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Jamestown+Settlement%2C+2110+Jamestown+Road%2C+Williamsburg%2C+VA+23185",
+      "label": "Jamestown Settlement — 2110 Jamestown Road, Williamsburg, VA 23185",
+      "learn_more": "https://jyfmuseums.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "29": [
+    {
+      "name": "Yorktown Battlefield Visitor Center",
+      "address": "1000 Colonial Parkway, Yorktown, VA 23690",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Yorktown+Battlefield+Visitor+Center%2C+1000+Colonial+Parkway%2C+Yorktown%2C+VA+23690",
+      "label": "Yorktown Battlefield Visitor Center — 1000 Colonial Parkway, Yorktown, VA 23690",
+      "learn_more": "https://www.nps.gov/york/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "30": [
+    {
+      "name": "Monticello",
+      "address": "1050 Monticello Loop, Charlottesville, VA 22902",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Monticello%2C+1050+Monticello+Loop%2C+Charlottesville%2C+VA+22902",
+      "label": "Monticello — 1050 Monticello Loop, Charlottesville, VA 22902",
+      "learn_more": "https://www.monticello.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "31": [
+    {
+      "name": "James Monroe's Highland",
+      "address": "2050 James Monroe Parkway, Charlottesville, VA 22902",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=James+Monroe%27s+Highland%2C+2050+James+Monroe+Parkway%2C+Charlottesville%2C+VA+22902",
+      "label": "James Monroe's Highland — 2050 James Monroe Parkway, Charlottesville, VA 22902",
+      "learn_more": "https://highland.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "32": [
+    {
+      "name": "James Madison's Montpelier",
+      "address": "11350 Constitution Highway, Montpelier Station, VA 22957",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=James+Madison%27s+Montpelier%2C+11350+Constitution+Highway%2C+Montpelier+Station%2C+VA+22957",
+      "label": "James Madison's Montpelier — 11350 Constitution Highway, Montpelier Station, VA 22957",
+      "learn_more": "https://www.montpelier.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "33": [
+    {
+      "name": "Luray Caverns",
+      "address": "101 Cave Hill Road, Luray, VA 22835",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Luray+Caverns%2C+101+Cave+Hill+Road%2C+Luray%2C+VA+22835",
+      "label": "Luray Caverns — 101 Cave Hill Road, Luray, VA 22835",
+      "learn_more": "https://www.luraycaverns.com/",
+      "learn_more_source": "official"
+    }
+  ],
+  "34": [
+    {
+      "name": "Shenandoah National Park, Thornton Gap Entrance (Skyline Drive)",
+      "address": "3655 U.S. Highway 211 East, Luray, VA 22835",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Shenandoah+National+Park%2C+Thornton+Gap+Entrance+%28Skyline+Drive%29%2C+3655+U.S.+Highway+211+East%2C+Luray%2C+VA+22835",
+      "label": "Shenandoah National Park, Thornton Gap Entrance (Skyline Drive) — 3655 U.S. Highway 211 East, Luray, VA 22835",
+      "learn_more": "https://www.nps.gov/shen/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "35": [
+    {
+      "name": "Harpers Ferry National Historical Park",
+      "address": "171 Shoreline Drive, Harpers Ferry, WV 25425",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Harpers+Ferry+National+Historical+Park%2C+171+Shoreline+Drive%2C+Harpers+Ferry%2C+WV+25425",
+      "label": "Harpers Ferry National Historical Park — 171 Shoreline Drive, Harpers Ferry, WV 25425",
+      "learn_more": "https://www.nps.gov/hafe/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "36": [
+    {
+      "name": "Antietam National Battlefield",
+      "address": "5831 Dunker Church Road, Sharpsburg, MD 21782",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Antietam+National+Battlefield%2C+5831+Dunker+Church+Road%2C+Sharpsburg%2C+MD+21782",
+      "label": "Antietam National Battlefield — 5831 Dunker Church Road, Sharpsburg, MD 21782",
+      "learn_more": "https://www.nps.gov/anti/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "37": [
+    {
+      "name": "Gettysburg National Military Park Museum and Visitor Center",
+      "address": "1195 Baltimore Pike, Gettysburg, PA 17325",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Gettysburg+National+Military+Park+Museum+and+Visitor+Center%2C+1195+Baltimore+Pike%2C+Gettysburg%2C+PA+17325",
+      "label": "Gettysburg National Military Park Museum and Visitor Center — 1195 Baltimore Pike, Gettysburg, PA 17325",
+      "learn_more": "https://www.nps.gov/gett/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "38": [
+    {
+      "name": "Eisenhower National Historic Site",
+      "address": "250 Eisenhower Farm Road, Gettysburg, PA 17325",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Eisenhower+National+Historic+Site%2C+250+Eisenhower+Farm+Road%2C+Gettysburg%2C+PA+17325",
+      "label": "Eisenhower National Historic Site — 250 Eisenhower Farm Road, Gettysburg, PA 17325",
+      "learn_more": "https://www.nps.gov/eise/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "39": [
+    {
+      "name": "U.S. Naval Academy Armel-Leftwich Visitor Center",
+      "address": "52 King George Street, Annapolis, MD 21402",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=U.S.+Naval+Academy+Armel-Leftwich+Visitor+Center%2C+52+King+George+Street%2C+Annapolis%2C+MD+21402",
+      "label": "U.S. Naval Academy Armel-Leftwich Visitor Center — 52 King George Street, Annapolis, MD 21402",
+      "learn_more": "https://navalacademytourism.com/visitor-center",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Maryland State House",
+      "address": "100 State Circle, Annapolis, MD 21401",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Maryland+State+House%2C+100+State+Circle%2C+Annapolis%2C+MD+21401",
+      "label": "Maryland State House — 100 State Circle, Annapolis, MD 21401",
+      "learn_more": "https://msa.maryland.gov/msa/mdstatehouse/html/home.html",
+      "learn_more_source": "official"
+    }
+  ],
+  "40": [
+    {
+      "name": "National Aquarium",
+      "address": "501 East Pratt Street, Baltimore, MD 21202",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=National+Aquarium%2C+501+East+Pratt+Street%2C+Baltimore%2C+MD+21202",
+      "label": "National Aquarium — 501 East Pratt Street, Baltimore, MD 21202",
+      "learn_more": "https://aqua.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Fort McHenry National Monument and Historic Shrine",
+      "address": "2400 East Fort Avenue, Baltimore, MD 21230",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+McHenry+National+Monument+and+Historic+Shrine%2C+2400+East+Fort+Avenue%2C+Baltimore%2C+MD+21230",
+      "label": "Fort McHenry National Monument and Historic Shrine — 2400 East Fort Avenue, Baltimore, MD 21230",
+      "learn_more": "https://www.nps.gov/fomc/index.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "41": [
+    {
+      "name": "Frontier Culture Museum",
+      "address": "1290 Richmond Avenue, Staunton, VA 24401",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Frontier+Culture+Museum%2C+1290+Richmond+Avenue%2C+Staunton%2C+VA+24401",
+      "label": "Frontier Culture Museum — 1290 Richmond Avenue, Staunton, VA 24401",
+      "learn_more": "https://www.frontiermuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "42": [
+    {
+      "name": "Woodrow Wilson Presidential Library and Museum",
+      "address": "20 North Coalter Street, Staunton, VA 24401",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Woodrow+Wilson+Presidential+Library+and+Museum%2C+20+North+Coalter+Street%2C+Staunton%2C+VA+24401",
+      "label": "Woodrow Wilson Presidential Library and Museum — 20 North Coalter Street, Staunton, VA 24401",
+      "learn_more": "https://www.woodrowwilson.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "43": [
+    {
+      "name": "Virginia State Capitol",
+      "address": "1000 Bank Street, Richmond, VA 23219",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Virginia+State+Capitol%2C+1000+Bank+Street%2C+Richmond%2C+VA+23219",
+      "label": "Virginia State Capitol — 1000 Bank Street, Richmond, VA 23219",
+      "learn_more": "https://vga.virginia.gov/visit/",
+      "learn_more_source": "official"
+    }
+  ],
+  "44": [
+    {
+      "name": "Maymont",
+      "address": "1700 Hampton Street, Richmond, VA 23220",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Maymont%2C+1700+Hampton+Street%2C+Richmond%2C+VA+23220",
+      "label": "Maymont — 1700 Hampton Street, Richmond, VA 23220",
+      "learn_more": "https://maymont.org/",
+      "learn_more_source": "official"
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "vocabulary": [
+    "hiking",
+    "birding",
+    "waterfalls",
+    "beach",
+    "paddling",
+    "kayak",
+    "wildlife",
+    "gardens",
+    "history",
+    "museum",
+    "scenic-drive",
+    "photography",
+    "lighthouse",
+    "camping",
+    "biking",
+    "mountains",
+    "coastal",
+    "walking-tour",
+    "driving-tour",
+    "caves",
+    "day-trip",
+    "overnight"
+  ],
+  "labels": {
+    "hiking": "Hiking",
+    "birding": "Birding",
+    "waterfalls": "Waterfalls",
+    "beach": "Beach",
+    "paddling": "Paddling",
+    "kayak": "Kayak",
+    "wildlife": "Wildlife",
+    "gardens": "Gardens",
+    "history": "History",
+    "museum": "Museum",
+    "scenic-drive": "Scenic drive",
+    "photography": "Photography",
+    "lighthouse": "Lighthouse",
+    "camping": "Camping",
+    "biking": "Biking",
+    "mountains": "Mountains",
+    "coastal": "Coastal",
+    "walking-tour": "Walking tour",
+    "driving-tour": "Driving tour",
+    "caves": "Caves",
+    "day-trip": "Day trip",
+    "overnight": "Overnight"
+  },
+  "trips": {
+    "1": {
+      "title": "Caledon State Park",
+      "tags": [
+        "hiking",
+        "birding",
+        "wildlife",
+        "camping",
+        "day-trip"
+      ],
+      "slug": "caledon-state-park"
+    },
+    "2": {
+      "title": "Westmoreland State Park",
+      "tags": [
+        "hiking",
+        "beach",
+        "birding",
+        "camping",
+        "day-trip"
+      ],
+      "slug": "westmoreland-state-park"
+    },
+    "3": {
+      "title": "Stratford Hall",
+      "tags": [
+        "history",
+        "gardens",
+        "day-trip"
+      ],
+      "slug": "stratford-hall"
+    },
+    "4": {
+      "title": "George Washington Birthplace National Monument",
+      "tags": [
+        "history",
+        "hiking",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "george-washington-birthplace-national-monument"
+    },
+    "5": {
+      "title": "Historic Kenmore & George Washington’s Ferry Farm",
+      "tags": [
+        "history",
+        "gardens",
+        "day-trip"
+      ],
+      "slug": "historic-kenmore-and-george-washingtons-ferry-farm"
+    },
+    "6": {
+      "title": "Fredericksburg & Chancellorsville Battlefields",
+      "tags": [
+        "history",
+        "driving-tour",
+        "hiking",
+        "day-trip"
+      ],
+      "slug": "fredericksburg-and-chancellorsville-battlefields"
+    },
+    "7": {
+      "title": "Thomas Stone National Historic Site & Mallows Bay",
+      "tags": [
+        "history",
+        "hiking",
+        "paddling",
+        "kayak",
+        "day-trip"
+      ],
+      "slug": "thomas-stone-national-historic-site-and-mallows-bay"
+    },
+    "8": {
+      "title": "Smallwood State Park",
+      "tags": [
+        "history",
+        "hiking",
+        "day-trip"
+      ],
+      "slug": "smallwood-state-park"
+    },
+    "9": {
+      "title": "Dr. Samuel A. Mudd House Museum",
+      "tags": [
+        "history",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "dr-samuel-a-mudd-house-museum"
+    },
+    "10": {
+      "title": "Piscataway Park & the National Colonial Farm",
+      "tags": [
+        "birding",
+        "hiking",
+        "wildlife",
+        "history",
+        "day-trip"
+      ],
+      "slug": "piscataway-park-and-the-national-colonial-farm"
+    },
+    "11": {
+      "title": "Calvert Marine Museum",
+      "tags": [
+        "museum",
+        "lighthouse",
+        "history",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "calvert-marine-museum"
+    },
+    "12": {
+      "title": "Calvert Cliffs State Park",
+      "tags": [
+        "hiking",
+        "beach",
+        "wildlife",
+        "day-trip"
+      ],
+      "slug": "calvert-cliffs-state-park"
+    },
+    "13": {
+      "title": "Historic St. Mary’s City",
+      "tags": [
+        "history",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "historic-st-marys-city"
+    },
+    "14": {
+      "title": "Point Lookout State Park",
+      "tags": [
+        "history",
+        "beach",
+        "lighthouse",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "point-lookout-state-park"
+    },
+    "15": {
+      "title": "Menokin",
+      "tags": [
+        "history",
+        "photography",
+        "day-trip"
+      ],
+      "slug": "menokin"
+    },
+    "16": {
+      "title": "Prince William Forest Park",
+      "tags": [
+        "hiking",
+        "wildlife",
+        "camping",
+        "biking",
+        "day-trip"
+      ],
+      "slug": "prince-william-forest-park"
+    },
+    "17": {
+      "title": "National Museum of the Marine Corps",
+      "tags": [
+        "museum",
+        "history",
+        "day-trip"
+      ],
+      "slug": "national-museum-of-the-marine-corps"
+    },
+    "18": {
+      "title": "Leesylvania State Park",
+      "tags": [
+        "hiking",
+        "history",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "leesylvania-state-park"
+    },
+    "19": {
+      "title": "Occoquan Bay National Wildlife Refuge & Occoquan Historic District",
+      "tags": [
+        "birding",
+        "hiking",
+        "wildlife",
+        "history",
+        "day-trip"
+      ],
+      "slug": "occoquan-bay-national-wildlife-refuge-and-occoquan-historic-district"
+    },
+    "20": {
+      "title": "Gunston Hall",
+      "tags": [
+        "history",
+        "gardens",
+        "day-trip"
+      ],
+      "slug": "gunston-hall"
+    },
+    "21": {
+      "title": "George Washington’s Mount Vernon",
+      "tags": [
+        "history",
+        "gardens",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "george-washingtons-mount-vernon"
+    },
+    "22": {
+      "title": "Lake Anna State Park",
+      "tags": [
+        "hiking",
+        "beach",
+        "kayak",
+        "camping",
+        "day-trip"
+      ],
+      "slug": "lake-anna-state-park"
+    },
+    "23": {
+      "title": "Widewater State Park",
+      "tags": [
+        "paddling",
+        "kayak",
+        "hiking",
+        "camping",
+        "day-trip"
+      ],
+      "slug": "widewater-state-park"
+    },
+    "24": {
+      "title": "Lincoln Memorial & the National Mall",
+      "tags": [
+        "history",
+        "walking-tour",
+        "photography",
+        "day-trip"
+      ],
+      "slug": "lincoln-memorial-and-the-national-mall"
+    },
+    "25": {
+      "title": "Torpedo Factory Art Center",
+      "tags": [
+        "history",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "torpedo-factory-art-center"
+    },
+    "26": {
+      "title": "Virginia Museum of Fine Arts",
+      "tags": [
+        "museum",
+        "day-trip"
+      ],
+      "slug": "virginia-museum-of-fine-arts"
+    },
+    "27": {
+      "title": "Colonial Williamsburg",
+      "tags": [
+        "history",
+        "walking-tour",
+        "museum",
+        "overnight"
+      ],
+      "slug": "colonial-williamsburg"
+    },
+    "28": {
+      "title": "Historic Jamestowne & Jamestown Settlement",
+      "tags": [
+        "history",
+        "museum",
+        "overnight"
+      ],
+      "slug": "historic-jamestowne-and-jamestown-settlement"
+    },
+    "29": {
+      "title": "Yorktown Battlefield",
+      "tags": [
+        "history",
+        "driving-tour",
+        "overnight"
+      ],
+      "slug": "yorktown-battlefield"
+    },
+    "30": {
+      "title": "Monticello",
+      "tags": [
+        "history",
+        "gardens",
+        "mountains",
+        "overnight"
+      ],
+      "slug": "monticello"
+    },
+    "31": {
+      "title": "James Monroe’s Highland",
+      "tags": [
+        "history",
+        "gardens",
+        "overnight"
+      ],
+      "slug": "james-monroes-highland"
+    },
+    "32": {
+      "title": "James Madison’s Montpelier",
+      "tags": [
+        "history",
+        "hiking",
+        "overnight"
+      ],
+      "slug": "james-madisons-montpelier"
+    },
+    "33": {
+      "title": "Luray Caverns",
+      "tags": [
+        "caves",
+        "photography",
+        "overnight"
+      ],
+      "slug": "luray-caverns"
+    },
+    "34": {
+      "title": "Shenandoah National Park & Skyline Drive",
+      "tags": [
+        "hiking",
+        "waterfalls",
+        "wildlife",
+        "scenic-drive",
+        "mountains",
+        "photography",
+        "overnight"
+      ],
+      "slug": "shenandoah-national-park-and-skyline-drive"
+    },
+    "35": {
+      "title": "Harpers Ferry National Historical Park",
+      "tags": [
+        "hiking",
+        "history",
+        "mountains",
+        "overnight"
+      ],
+      "slug": "harpers-ferry-national-historical-park"
+    },
+    "36": {
+      "title": "Antietam National Battlefield",
+      "tags": [
+        "history",
+        "driving-tour",
+        "hiking",
+        "overnight"
+      ],
+      "slug": "antietam-national-battlefield"
+    },
+    "37": {
+      "title": "Gettysburg National Military Park",
+      "tags": [
+        "history",
+        "museum",
+        "driving-tour",
+        "overnight"
+      ],
+      "slug": "gettysburg-national-military-park"
+    },
+    "38": {
+      "title": "Eisenhower National Historic Site",
+      "tags": [
+        "history",
+        "overnight"
+      ],
+      "slug": "eisenhower-national-historic-site"
+    },
+    "39": {
+      "title": "U.S. Naval Academy & Maryland State House",
+      "tags": [
+        "history",
+        "walking-tour",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "u-s-naval-academy-and-maryland-state-house"
+    },
+    "40": {
+      "title": "National Aquarium & Fort McHenry",
+      "tags": [
+        "wildlife",
+        "history",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "national-aquarium-and-fort-mchenry"
+    },
+    "41": {
+      "title": "Frontier Culture Museum",
+      "tags": [
+        "history",
+        "museum",
+        "overnight"
+      ],
+      "slug": "frontier-culture-museum"
+    },
+    "42": {
+      "title": "Woodrow Wilson Presidential Library & Museum",
+      "tags": [
+        "history",
+        "museum",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "woodrow-wilson-presidential-library-and-museum"
+    },
+    "43": {
+      "title": "Virginia State Capitol",
+      "tags": [
+        "history",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "virginia-state-capitol"
+    },
+    "44": {
+      "title": "Maymont",
+      "tags": [
+        "gardens",
+        "wildlife",
+        "history",
+        "overnight"
+      ],
+      "slug": "maymont"
+    }
+  }
+}
