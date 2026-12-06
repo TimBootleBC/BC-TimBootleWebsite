@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="39 Local Adventures from Weymouth, MA. Drive times from Weymouth, MA.">
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <title>39 Local Adventures from Weymouth, MA | Tim Bootle</title>
+  <script src="../js/https-redirect.js"></script>
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    .adventure-jump {
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
+    }
+    .adventure-jump li { display: inline; }
+    .adventure-jump li + li::before {
+      content: " · ";
+      color: var(--ink-500);
+    }
+    .adventure-jump a {
+      color: var(--blue-500);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .adventure-jump a:hover { text-decoration: underline; }
+    .weekend-toc { margin: 0 0 36px; }
+    .adventure-card,
+    .weekend-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 24px rgba(19, 32, 51, 0.06);
+      padding: 28px 30px;
+      margin: 0 0 18px;
+    }
+    .weekend-card { padding-bottom: 12px; }
+    .adventure-card h3,
+    .weekend-card > h3 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+    .adventure-card h4 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+    }
+    .adventure-card h3 a,
+    .adventure-card h4 a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .adventure-card h3 a:hover,
+    .adventure-card h4 a:hover {
+      color: var(--blue-500);
+      text-decoration: underline;
+    }
+    .weekend-card .adventure-card {
+      box-shadow: none;
+      margin: 16px 0;
+    }
+    .adventure-meta {
+      margin: 0 0 10px;
+      color: var(--ink-500);
+      font-size: 0.95rem;
+    }
+    .adventure-card p:last-child { margin-bottom: 0; }
+    .trip-back { margin: 0 0 22px; }
+    .tag-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+    }
+    .tag-chips li {
+      margin: 0;
+      padding: 3px 9px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #eef2f6;
+      color: var(--ink-500);
+      font-size: 0.75rem;
+      letter-spacing: 0.02em;
+      line-height: 1.4;
+    }
+
+    .map-stops {
+      margin: 12px 0 14px;
+      padding: 0;
+      list-style: none;
+    }
+    .map-stops li { margin: 0 0 8px; }
+    .map-stops li:last-child { margin-bottom: 0; }
+
+    .trip-filter {
+      margin: 0 0 28px;
+      padding: 16px 16px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      box-shadow: 0 10px 24px rgba(19, 32, 51, 0.06);
+    }
+    .trip-filter-legend {
+      margin: 0 0 10px;
+      font-weight: 700;
+      font-size: 1.02rem;
+      letter-spacing: -0.01em;
+    }
+    .trip-filter-search {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      margin: 0 0 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink-900);
+      font: inherit;
+      font-size: 16px;
+      line-height: 1.4;
+    }
+    .trip-filter-search:focus {
+      outline: 2px solid var(--blue-500);
+      outline-offset: 2px;
+      border-color: var(--blue-500);
+    }
+    .trip-filter-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 12px;
+      padding: 0;
+      border: 0;
+    }
+    .trip-filter-tags legend {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+    }
+    .trip-filter-tags label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      padding: 8px 12px;
+      min-height: 44px;
+      box-sizing: border-box;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #eef2f6;
+      color: var(--ink-700);
+      font-size: 0.9rem;
+      line-height: 1.3;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+    .trip-filter-tags label:has(input:focus-visible) {
+      outline: 2px solid var(--blue-500);
+      outline-offset: 2px;
+    }
+    .trip-filter-tags label:has(input:checked) {
+      background: #e9f2ff;
+      border-color: var(--blue-500);
+      color: var(--ink-900);
+      font-weight: 700;
+    }
+    .trip-filter-tags input {
+      width: 18px;
+      height: 18px;
+      margin: 0;
+      accent-color: var(--blue-500);
+      flex-shrink: 0;
+    }
+    .trip-filter-count-text {
+      font-weight: 400;
+      color: var(--ink-500);
+    }
+    .trip-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 16px;
+    }
+    .trip-filter-clear {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink-900);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .trip-filter-clear:hover {
+      background: #eef2f6;
+    }
+    .trip-filter-clear:focus-visible {
+      outline: 2px solid var(--blue-500);
+      outline-offset: 2px;
+    }
+    .trip-filter-status {
+      margin: 0;
+      color: var(--ink-700);
+      font-size: 0.95rem;
+    }
+    .trip-filter-empty {
+      margin: 0 0 22px;
+      padding: 16px 18px;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      color: var(--ink-700);
+    }
+    .adventure-card .tag-chips li.is-filter-chip {
+      cursor: pointer;
+    }
+    .adventure-card .tag-chips li.is-filter-chip:hover,
+    .adventure-card .tag-chips li.is-filter-chip:focus-visible {
+      background: #e9f2ff;
+      border-color: var(--blue-500);
+      color: var(--ink-900);
+    }
+    .adventure-card .tag-chips li.is-filter-chip:focus-visible {
+      outline: 2px solid var(--blue-500);
+      outline-offset: 2px;
+    }
+
+
+
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+<nav class="site-nav" aria-label="Primary navigation">
+  <a class="brand" href="../index.html" aria-label="Tim Bootle home">
+    <span class="brand-mark">TB</span>
+    <span class="brand-text">
+      <strong>Tim Bootle</strong>
+      <small>Technology Leader · Engineer · Builder</small>
+    </span>
+  </a>
+
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+    <span class="sr-only">Toggle navigation</span>
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="nav-links" id="nav-links">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../reading-list.html">Reading List</a>
+    <a href="../contact.html">Contact</a>
+  </div>
+</nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container narrow">
+      <p class="eyebrow">From Weymouth, MA</p>
+      <h1>39 Local Adventures from Weymouth, MA</h1>
+      <p>Drive times are from Weymouth, MA (Town Hall, 75 Middle Street). 39 history-focused adventures: 31 day trips and 6 weekend getaways with 8 overnight adventures.</p>
+      <p>Day trips are 90 minutes or less one way. Weekend getaways are longer drives, up to 3 hr 30 min one way. Drive times are estimates from OpenStreetMap-based routing without traffic, so allow extra time around Boston. Many historic sites are seasonal or open limited days, so check each Learn more link before you go.</p>
+    </div>
+  </section>
+
+  <section class="section section-light">
+    <div class="container narrow">
+      <ul class="adventure-jump">
+        <li><a href="#day-trips">Day trips</a></li>
+        <li><a href="#weekend-getaways">Weekend getaways</a></li>
+      </ul>
+
+      <form class="trip-filter" id="trip-filter" role="search">
+        <p class="trip-filter-legend" id="trip-filter-heading">Find a trip</p>
+        <label class="sr-only" for="trip-filter-query">Search trips by name, place, or description</label>
+        <input class="trip-filter-search" id="trip-filter-query" type="search" name="q" placeholder="Search by name, town, or description" autocomplete="off" enterkeyhint="search">
+        <fieldset class="trip-filter-tags">
+          <legend>Filter by activity. A trip must match every box you tick.</legend>
+        <label><input type="checkbox" name="tag" value="hiking"> Hiking <span class="trip-filter-count-text">(4)</span></label>
+        <label><input type="checkbox" name="tag" value="gardens"> Gardens <span class="trip-filter-count-text">(5)</span></label>
+        <label><input type="checkbox" name="tag" value="history"> History <span class="trip-filter-count-text">(38)</span></label>
+        <label><input type="checkbox" name="tag" value="museum"> Museum <span class="trip-filter-count-text">(31)</span></label>
+        <label><input type="checkbox" name="tag" value="coastal"> Coastal <span class="trip-filter-count-text">(12)</span></label>
+        <label><input type="checkbox" name="tag" value="walking-tour"> Walking tour <span class="trip-filter-count-text">(15)</span></label>
+        <label><input type="checkbox" name="tag" value="driving-tour"> Driving tour <span class="trip-filter-count-text">(1)</span></label>
+        <label><input type="checkbox" name="tag" value="presidential"> Presidential <span class="trip-filter-count-text">(4)</span></label>
+        <label><input type="checkbox" name="tag" value="revolutionary-war"> Revolutionary War <span class="trip-filter-count-text">(10)</span></label>
+        <label><input type="checkbox" name="tag" value="colonial"> Colonial <span class="trip-filter-count-text">(12)</span></label>
+        <label><input type="checkbox" name="tag" value="pilgrim"> Pilgrim <span class="trip-filter-count-text">(4)</span></label>
+        <label><input type="checkbox" name="tag" value="maritime"> Maritime <span class="trip-filter-count-text">(11)</span></label>
+        <label><input type="checkbox" name="tag" value="day-trip"> Day trip <span class="trip-filter-count-text">(31)</span></label>
+        <label><input type="checkbox" name="tag" value="overnight"> Overnight <span class="trip-filter-count-text">(8)</span></label>
+        </fieldset>
+        <div class="trip-filter-bar">
+          <button class="trip-filter-clear" type="reset">Clear</button>
+          <p class="trip-filter-status" id="trip-filter-status" aria-live="polite">Showing 39 of 39</p>
+        </div>
+      </form>
+      <p class="trip-filter-empty" id="trip-filter-empty" hidden>No trips match those filters. Clear them to see the full list.</p>
+
+      <div class="section-heading" id="day-trips">
+        <h2>Day trips</h2>
+      </div>
+      <article class="adventure-card" id="adventure-1" data-tags="history, presidential, revolutionary-war, gardens, walking-tour, day-trip">
+  <h3><a href="adams-national-historical-park-and-united-first-parish-church/">Adams National Historical Park &amp; United First Parish Church</a></h3>
+  <p class="adventure-meta">Quincy, MA · About 20 min total driving from Weymouth</p>
+  <p>Visit the birthplaces of John Adams and John Quincy Adams and Peacefield’s Old House, where four generations of the Adams family lived from 1788 to 1927. Then see the crypt at the Church of the Presidents, where both presidents and their wives are entombed.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Adams+National+Historical+Park+Visitor+Center%2C+1250+Hancock+Street%2C+Quincy%2C+MA+02169" target="_blank" rel="noopener noreferrer">Adams National Historical Park Visitor Center — 1250 Hancock Street, Quincy, MA 02169</a> · <a class="text-link" href="https://www.nps.gov/adam/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=United+First+Parish+Church+%28Church+of+the+Presidents%29%2C+1306+Hancock+Street%2C+Quincy%2C+MA+02169" target="_blank" rel="noopener noreferrer">United First Parish Church (Church of the Presidents) — 1306 Hancock Street, Quincy, MA 02169</a> · <a class="text-link" href="https://ufpc.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Adams+National+Historical+Park+and+United+First+Parish+Church+Quincy%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Presidential</li><li>Revolutionary War</li><li>Gardens</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-2" data-tags="history, colonial, museum, day-trip">
+  <h3><a href="abigail-adams-birthplace-and-sylvanus-thayer-birthplace/">Abigail Adams Birthplace &amp; Sylvanus Thayer Birthplace</a></h3>
+  <p class="adventure-meta">Weymouth / Braintree, MA · About 20 min total driving from Weymouth</p>
+  <p>Tour the 1685 Weymouth house where Abigail Smith Adams lived for the first twenty years of her life. Then see the Braintree saltbox where Sylvanus Thayer, the “Father of West Point,” was born in 1785. Both are run by local historical societies and open on posted days, so check each Learn more link first.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Abigail+Adams+Birthplace%2C+180+Norton+Street%2C+Weymouth%2C+MA+02191" target="_blank" rel="noopener noreferrer">Abigail Adams Birthplace — 180 Norton Street, Weymouth, MA 02191</a> · <a class="text-link" href="https://abigailadamsbirthplace.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sylvanus+Thayer+Birthplace%2C+786+Washington+Street%2C+Braintree%2C+MA+02184" target="_blank" rel="noopener noreferrer">Sylvanus Thayer Birthplace — 786 Washington Street, Braintree, MA 02184</a> · <a class="text-link" href="https://braintree-historical.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Abigail+Adams+Birthplace+and+Sylvanus+Thayer+Birthplace+Weymouth" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Colonial</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-3" data-tags="history, maritime, museum, day-trip">
+  <h3><a href="uss-salem-and-the-united-states-naval-shipbuilding-museum/">USS Salem &amp; the United States Naval Shipbuilding Museum</a></h3>
+  <p class="adventure-meta">Quincy, MA · About 20 min total driving from Weymouth</p>
+  <p>Go aboard USS Salem, the world’s only preserved heavy cruiser, at the former Fore River Shipyard in Quincy. The museum is open seasonally.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=United+States+Naval+Shipbuilding+Museum+%28USS+Salem%29%2C+549+South+Street%2C+Pier+3%2C+Quincy%2C+MA+02169" target="_blank" rel="noopener noreferrer">United States Naval Shipbuilding Museum (USS Salem) — 549 South Street, Pier 3, Quincy, MA 02169</a> · <a class="text-link" href="https://uss-salem.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=USS+Salem+and+the+United+States+Naval+Shipbuilding+Museum+Quincy%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Maritime</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-4" data-tags="history, colonial, hiking, coastal, day-trip">
+  <h3><a href="old-ship-church-and-worlds-end/">Old Ship Church &amp; World’s End</a></h3>
+  <p class="adventure-meta">Hingham, MA · About 20 min total driving from Weymouth</p>
+  <p>See Old Ship Church, a National Historic Landmark that has stood on Hingham’s Main Street since 1681 and is the only remaining 17th-century Puritan meeting house in the U.S. Then walk World’s End, 251 acres of coastline, open fields, tree-lined paths and woodlands.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Old+Ship+Church%2C+90+Main+Street%2C+Hingham%2C+MA+02043" target="_blank" rel="noopener noreferrer">Old Ship Church — 90 Main Street, Hingham, MA 02043</a> · <a class="text-link" href="https://oldshipchurch.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=World%E2%80%99s+End%2C+250+Martin%E2%80%99s+Lane%2C+Hingham%2C+MA+02043" target="_blank" rel="noopener noreferrer">World’s End — 250 Martin’s Lane, Hingham, MA 02043</a> · <a class="text-link" href="https://thetrustees.org/place/worlds-end-hingham/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Old+Ship+Church+and+World%27s+End+Hingham%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Colonial</li><li>Hiking</li><li>Coastal</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-5" data-tags="history, maritime, museum, coastal, day-trip">
+  <h3><a href="hull-lifesaving-museum/">Hull Lifesaving Museum</a></h3>
+  <p class="adventure-meta">Hull, MA · About 45 min total driving from Weymouth</p>
+  <p>Visit the former Point Allerton U.S. Life-Saving Station, built in 1889, now a museum that preserves the history of Boston Harbor lifesaving.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hull+Lifesaving+Museum%2C+1117+Nantasket+Avenue%2C+Hull%2C+MA+02045" target="_blank" rel="noopener noreferrer">Hull Lifesaving Museum — 1117 Nantasket Avenue, Hull, MA 02045</a> · <a class="text-link" href="https://hulllifesavingmuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Hull+Lifesaving+Museum+Hull%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Maritime</li><li>Museum</li><li>Coastal</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-6" data-tags="history, colonial, museum, day-trip">
+  <h3><a href="fairbanks-house/">Fairbanks House</a></h3>
+  <p class="adventure-meta">Dedham, MA · About 55 min total driving from Weymouth</p>
+  <p>Visit the Fairbanks House, built in 1637 and the oldest surviving timber-framed house in North America.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Fairbanks+House%2C+511+East+Street%2C+Dedham%2C+MA+02026" target="_blank" rel="noopener noreferrer">Fairbanks House — 511 East Street, Dedham, MA 02026</a> · <a class="text-link" href="https://www.fairbankshouse.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Fairbanks+House+Dedham%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Colonial</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-7" data-tags="history, presidential, museum, coastal, day-trip">
+  <h3><a href="john-f-kennedy-presidential-library-and-museum/">John F. Kennedy Presidential Library &amp; Museum</a></h3>
+  <p class="adventure-meta">Boston, MA · About 45 min total driving from Weymouth</p>
+  <p>See the permanent exhibits on John F. Kennedy’s life and presidency at the nation’s official memorial to him, a building designed by I. M. Pei beside Boston Harbor.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=John+F.+Kennedy+Presidential+Library+and+Museum%2C+220+Morrissey+Boulevard%2C+Boston%2C+MA+02125" target="_blank" rel="noopener noreferrer">John F. Kennedy Presidential Library and Museum — 220 Morrissey Boulevard, Boston, MA 02125</a> · <a class="text-link" href="https://www.jfklibrary.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=John+F.+Kennedy+Presidential+Library+and+Museum+Boston%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Presidential</li><li>Museum</li><li>Coastal</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-8" data-tags="history, presidential, museum, day-trip">
+  <h3><a href="john-f-kennedy-national-historic-site/">John F. Kennedy National Historic Site</a></h3>
+  <p class="adventure-meta">Brookline, MA · About 1 hr 10 min total driving from Weymouth</p>
+  <p>See the Beals Street house where John F. Kennedy was born, which his mother, Rose Kennedy, recreated to share her memories of his early years. The house is open seasonally, so check the park page for current visiting options.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=John+F.+Kennedy+National+Historic+Site%2C+83+Beals+Street%2C+Brookline%2C+MA+02446" target="_blank" rel="noopener noreferrer">John F. Kennedy National Historic Site — 83 Beals Street, Brookline, MA 02446</a> · <a class="text-link" href="https://www.nps.gov/jofi/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=John+F.+Kennedy+National+Historic+Site+Brookline%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Presidential</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-9" data-tags="history, revolutionary-war, walking-tour, coastal, day-trip">
+  <h3><a href="dorchester-heights-and-fort-independence/">Dorchester Heights &amp; Fort Independence</a></h3>
+  <p class="adventure-meta">South Boston, MA · About 55 min total driving from Weymouth</p>
+  <p>See the 1902 marble monument at Dorchester Heights, where Washington’s forces fortified the hill with cannon on March 4, 1776 and the British evacuated Boston two weeks later. Then walk Castle Island to Fort Independence, a granite fort built from 1834 to 1851 on a site used for forts since 1623.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Dorchester+Heights+National+Historic+Site%2C+1+Thomas+Park%2C+Boston%2C+MA+02127" target="_blank" rel="noopener noreferrer">Dorchester Heights National Historic Site — 1 Thomas Park, Boston, MA 02127</a> · <a class="text-link" href="https://www.nps.gov/bost/learn/historyculture/dohe.htm" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Fort+Independence+%28Castle+Island%29%2C+2010+William+J.+Day+Boulevard%2C+Boston%2C+MA+02127" target="_blank" rel="noopener noreferrer">Fort Independence (Castle Island) — 2010 William J. Day Boulevard, Boston, MA 02127</a> · <a class="text-link" href="https://www.mass.gov/locations/castle-island-pleasure-bay-m-street-beach-and-carson-beach" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Dorchester+Heights+and+Fort+Independence+South+Boston%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Walking tour</li><li>Coastal</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-10" data-tags="history, revolutionary-war, museum, walking-tour, day-trip">
+  <h3><a href="old-state-house-and-old-south-meeting-house/">Old State House &amp; Old South Meeting House</a></h3>
+  <p class="adventure-meta">Boston, MA · About 55 min total driving from Weymouth</p>
+  <p>Visit the Old State House, built in 1713, where the Declaration of Independence was first read to Bostonians, and Old South Meeting House, where the Boston Tea Party began in 1773.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Old+State+House%2C+206+Washington+Street%2C+Boston%2C+MA+02109" target="_blank" rel="noopener noreferrer">Old State House — 206 Washington Street, Boston, MA 02109</a> · <a class="text-link" href="https://revolutionaryspaces.org/discover/old-state-house/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Old+South+Meeting+House%2C+310+Washington+Street%2C+Boston%2C+MA+02108" target="_blank" rel="noopener noreferrer">Old South Meeting House — 310 Washington Street, Boston, MA 02108</a> · <a class="text-link" href="https://revolutionaryspaces.org/discover/old-south-meeting-house/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Old+State+House+and+Old+South+Meeting+House+Boston%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Museum</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-11" data-tags="history, revolutionary-war, colonial, walking-tour, day-trip">
+  <h3><a href="paul-revere-house-and-old-north-church/">Paul Revere House &amp; Old North Church</a></h3>
+  <p class="adventure-meta">Boston, MA · About 55 min total driving from Weymouth</p>
+  <p>Tour Paul Revere’s home, built about 1680 and the oldest building in downtown Boston, then visit Old North Church, famous for “one if by land, and two if by sea.”</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Paul+Revere+House%2C+19+North+Square%2C+Boston%2C+MA+02113" target="_blank" rel="noopener noreferrer">Paul Revere House — 19 North Square, Boston, MA 02113</a> · <a class="text-link" href="https://www.paulreverehouse.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Old+North+Church+%26+Historic+Site%2C+193+Salem+Street%2C+Boston%2C+MA+02113" target="_blank" rel="noopener noreferrer">Old North Church &amp; Historic Site — 193 Salem Street, Boston, MA 02113</a> · <a class="text-link" href="https://www.oldnorth.com/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Paul+Revere+House+and+Old+North+Church+Boston%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Colonial</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-12" data-tags="history, revolutionary-war, maritime, museum, day-trip">
+  <h3><a href="uss-constitution-museum-and-bunker-hill-monument/">USS Constitution Museum &amp; Bunker Hill Monument</a></h3>
+  <p class="adventure-meta">Charlestown, MA · About 1 hr total driving from Weymouth</p>
+  <p>Visit the USS Constitution Museum beside “Old Ironsides,” the world’s oldest commissioned warship afloat. Then see the Bunker Hill Monument, which commemorates the Revolution’s first major battle on June 17, 1775.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=USS+Constitution+Museum%2C+1+Constitution+Road%2C+Charlestown%2C+MA+02129" target="_blank" rel="noopener noreferrer">USS Constitution Museum — 1 Constitution Road, Charlestown, MA 02129</a> · <a class="text-link" href="https://ussconstitutionmuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bunker+Hill+Monument%2C+43+Monument+Square%2C+Charlestown%2C+MA+02129" target="_blank" rel="noopener noreferrer">Bunker Hill Monument — 43 Monument Square, Charlestown, MA 02129</a> · <a class="text-link" href="https://www.nps.gov/bost/learn/historyculture/bhm.htm" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=USS+Constitution+Museum+and+Bunker+Hill+Monument+Charlestown%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Maritime</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-13" data-tags="history, revolutionary-war, museum, day-trip">
+  <h3><a href="boston-tea-party-ships-and-museum/">Boston Tea Party Ships &amp; Museum</a></h3>
+  <p class="adventure-meta">Boston, MA · About 50 min total driving from Weymouth</p>
+  <p>Board the full-scale replica ships Beaver and Eleanor and throw replica tea crates into Boston Harbor on a guided tour of the 1773 Tea Party.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Boston+Tea+Party+Ships+%26+Museum%2C+306+Congress+Street%2C+Boston%2C+MA+02210" target="_blank" rel="noopener noreferrer">Boston Tea Party Ships &amp; Museum — 306 Congress Street, Boston, MA 02210</a> · <a class="text-link" href="https://www.bostonteapartyship.com/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Boston+Tea+Party+Ships+and+Museum+Boston%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-14" data-tags="history, museum, walking-tour, day-trip">
+  <h3><a href="museum-of-african-american-history-and-the-black-heritage-trail/">Museum of African American History &amp; the Black Heritage Trail</a></h3>
+  <p class="adventure-meta">Beacon Hill, Boston, MA · About 55 min total driving from Weymouth</p>
+  <p>Visit the museum in the Abiel Smith School, then walk the free Black Heritage Trail, about 1.5 miles of 19th-century Black community sites on Beacon Hill that ends at the African Meeting House.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Museum+of+African+American+History%2C+46+Joy+Street%2C+Boston%2C+MA+02114" target="_blank" rel="noopener noreferrer">Museum of African American History — 46 Joy Street, Boston, MA 02114</a> · <a class="text-link" href="https://www.maah.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Museum+of+African+American+History+and+the+Black+Heritage+Trail+Beacon+Hill%2C+Boston%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Museum</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-15" data-tags="history, revolutionary-war, museum, gardens, day-trip">
+  <h3><a href="longfellow-house-washingtons-headquarters/">Longfellow House – Washington’s Headquarters</a></h3>
+  <p class="adventure-meta">Cambridge, MA · About 1 hr 10 min total driving from Weymouth</p>
+  <p>Tour the 1759 Georgian house that was George Washington’s first long-term headquarters of the American Revolution and later the home where Henry Wadsworth Longfellow wrote.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Longfellow+House+%E2%80%93+Washington%E2%80%99s+Headquarters+National+Historic+Site%2C+105+Brattle+Street%2C+Cambridge%2C+MA+02138" target="_blank" rel="noopener noreferrer">Longfellow House – Washington’s Headquarters National Historic Site — 105 Brattle Street, Cambridge, MA 02138</a> · <a class="text-link" href="https://www.nps.gov/long/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Longfellow+House+%E2%80%93+Washington%27s+Headquarters+Cambridge%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Museum</li><li>Gardens</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-16" data-tags="museum, gardens, day-trip">
+  <h3><a href="museum-of-fine-arts-and-isabella-stewart-gardner-museum/">Museum of Fine Arts &amp; Isabella Stewart Gardner Museum</a></h3>
+  <p class="adventure-meta">Boston, MA · About 1 hr total driving from Weymouth</p>
+  <p>Explore the more than 100 galleries of the Museum of Fine Arts, then visit the Venetian-palace-style building that Isabella Stewart Gardner designed to hold her art collection.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Museum+of+Fine+Arts%2C+Boston%2C+465+Huntington+Avenue%2C+Boston%2C+MA+02115" target="_blank" rel="noopener noreferrer">Museum of Fine Arts, Boston — 465 Huntington Avenue, Boston, MA 02115</a> · <a class="text-link" href="https://www.mfa.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Isabella+Stewart+Gardner+Museum%2C+25+Evans+Way%2C+Boston%2C+MA+02115" target="_blank" rel="noopener noreferrer">Isabella Stewart Gardner Museum — 25 Evans Way, Boston, MA 02115</a> · <a class="text-link" href="https://www.gardnermuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Museum+of+Fine+Arts+and+Isabella+Stewart+Gardner+Museum+Boston%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>Museum</li><li>Gardens</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-17" data-tags="history, revolutionary-war, driving-tour, hiking, day-trip">
+  <h3><a href="lexington-and-concord-minute-man-national-historical-park/">Lexington &amp; Concord: Minute Man National Historical Park</a></h3>
+  <p class="adventure-meta">Lexington / Lincoln / Concord, MA · About 2 hr 5 min total driving from Weymouth</p>
+  <p>Follow the first battle of the American Revolution, April 19, 1775. Start at Buckman Tavern on Lexington Green, where Captain John Parker’s militia gathered, then visit the Battle Road and North Bridge visitor centers in Minute Man National Historical Park.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Buckman+Tavern%2C+1+Bedford+Street%2C+Lexington%2C+MA+02420" target="_blank" rel="noopener noreferrer">Buckman Tavern — 1 Bedford Street, Lexington, MA 02420</a> · <a class="text-link" href="https://www.lexingtonhistory.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Minute+Man+National+Historical+Park+%E2%80%93+Battle+Road+Visitor+Center%2C+250+North+Great+Road%2C+Lincoln%2C+MA+01773" target="_blank" rel="noopener noreferrer">Minute Man National Historical Park – Battle Road Visitor Center — 250 North Great Road, Lincoln, MA 01773</a> · <a class="text-link" href="https://www.nps.gov/mima/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Minute+Man+National+Historical+Park+%E2%80%93+North+Bridge+Visitor+Center%2C+174+Liberty+Street%2C+Concord%2C+MA+01742" target="_blank" rel="noopener noreferrer">Minute Man National Historical Park – North Bridge Visitor Center — 174 Liberty Street, Concord, MA 01742</a> · <a class="text-link" href="https://www.nps.gov/mima/planyourvisit/north-bridge-visitor-center.htm" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Lexington+and+Concord%3A+Minute+Man+National+Historical+Park+Lexington" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Driving tour</li><li>Hiking</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-18" data-tags="history, museum, hiking, walking-tour, day-trip">
+  <h3><a href="concord-concord-museum-orchard-house-and-walden-pond/">Concord: Concord Museum, Orchard House &amp; Walden Pond</a></h3>
+  <p class="adventure-meta">Concord, MA · About 1 hr 55 min total driving from Weymouth</p>
+  <p>See Paul Revere’s lantern and Thoreau’s desk at the Concord Museum, take a guided tour of Louisa May Alcott’s Orchard House, then walk around Walden Pond and visit the replica of Thoreau’s one-room cabin.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Concord+Museum%2C+53+Cambridge+Turnpike%2C+Concord%2C+MA+01742" target="_blank" rel="noopener noreferrer">Concord Museum — 53 Cambridge Turnpike, Concord, MA 01742</a> · <a class="text-link" href="https://concordmuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Orchard+House%2C+399+Lexington+Road%2C+Concord%2C+MA+01742" target="_blank" rel="noopener noreferrer">Orchard House — 399 Lexington Road, Concord, MA 01742</a> · <a class="text-link" href="https://louisamayalcott.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Walden+Pond+State+Reservation%2C+915+Walden+Street%2C+Concord%2C+MA+01742" target="_blank" rel="noopener noreferrer">Walden Pond State Reservation — 915 Walden Street, Concord, MA 01742</a> · <a class="text-link" href="https://www.mass.gov/locations/walden-pond-state-reservation" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Concord%3A+Concord+Museum%2C+Orchard+House+and+Walden+Pond+Concord%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Museum</li><li>Hiking</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-19" data-tags="history, pilgrim, colonial, museum, day-trip">
+  <h3><a href="plimoth-patuxet-museums/">Plimoth Patuxet Museums</a></h3>
+  <p class="adventure-meta">Plymouth, MA · About 1 hr 25 min total driving from Weymouth</p>
+  <p>Walk the 17th-Century English Village, a recreated Pilgrim farming and maritime community with costumed role players, and the Historic Patuxet Homesite, where you learn about Wampanoag heritage and 17th-century life. The museums are open seasonally.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Plimoth+Patuxet+Museums%2C+137+Warren+Avenue%2C+Plymouth%2C+MA+02360" target="_blank" rel="noopener noreferrer">Plimoth Patuxet Museums — 137 Warren Avenue, Plymouth, MA 02360</a> · <a class="text-link" href="https://plimoth.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Plimoth+Patuxet+Museums+Plymouth%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Pilgrim</li><li>Colonial</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-20" data-tags="history, pilgrim, colonial, museum, coastal, walking-tour, day-trip">
+  <h3><a href="plymouth-rock-mayflower-ii-and-pilgrim-hall-museum/">Plymouth Rock, Mayflower II &amp; Pilgrim Hall Museum</a></h3>
+  <p class="adventure-meta">Plymouth, MA · About 1 hr 20 min total driving from Weymouth</p>
+  <p>See Plymouth Rock and the Mayflower II, a full-scale reproduction of the 1620 ship that is managed by Plimoth Patuxet Museums, on the waterfront in Pilgrim Memorial State Park. Then visit Pilgrim Hall Museum, “America’s Museum of Pilgrim Possessions.”</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Plymouth+Rock+%28Pilgrim+Memorial+State+Park%29%2C+79+Water+Street%2C+Plymouth%2C+MA+02360" target="_blank" rel="noopener noreferrer">Plymouth Rock (Pilgrim Memorial State Park) — 79 Water Street, Plymouth, MA 02360</a> · <a class="text-link" href="https://www.mass.gov/locations/pilgrim-memorial-state-park" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Pilgrim+Hall+Museum%2C+75+Court+Street%2C+Plymouth%2C+MA+02360" target="_blank" rel="noopener noreferrer">Pilgrim Hall Museum — 75 Court Street, Plymouth, MA 02360</a> · <a class="text-link" href="https://www.pilgrimhall.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Plymouth+Rock%2C+Mayflower+II+and+Pilgrim+Hall+Museum+Plymouth%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Pilgrim</li><li>Colonial</li><li>Museum</li><li>Coastal</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-21" data-tags="history, pilgrim, colonial, hiking, day-trip">
+  <h3><a href="duxbury-alden-house-and-myles-standish-monument/">Duxbury: Alden House &amp; Myles Standish Monument</a></h3>
+  <p class="adventure-meta">Duxbury, MA · About 1 hr 20 min total driving from Weymouth</p>
+  <p>Tour the Alden House Historic Site, a National Historic Landmark on the 1627 land grant to Mayflower passengers John and Priscilla Alden. Then see the 116-foot Myles Standish Monument, topped by a 14-foot statue of the Plymouth Colony military leader.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Alden+House+Historic+Site%2C+105+Alden+Street%2C+Duxbury%2C+MA+02332" target="_blank" rel="noopener noreferrer">Alden House Historic Site — 105 Alden Street, Duxbury, MA 02332</a> · <a class="text-link" href="https://alden.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Myles+Standish+Monument+State+Reservation%2C+Crescent+Street%2C+Duxbury%2C+MA+02332" target="_blank" rel="noopener noreferrer">Myles Standish Monument State Reservation — Crescent Street, Duxbury, MA 02332</a> · <a class="text-link" href="https://www.mass.gov/locations/myles-standish-monument-state-reservation" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Duxbury%3A+Alden+House+and+Myles+Standish+Monument+Duxbury%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Pilgrim</li><li>Colonial</li><li>Hiking</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-22" data-tags="history, maritime, museum, coastal, walking-tour, day-trip">
+  <h3><a href="salem-maritime-national-historical-park-and-house-of-the-seven-gables/">Salem Maritime National Historical Park &amp; House of the Seven Gables</a></h3>
+  <p class="adventure-meta">Salem, MA · About 1 hr 50 min total driving from Weymouth</p>
+  <p>Walk Salem’s historic waterfront, including Derby Wharf and the Friendship of Salem, then tour the 1668 mansion that inspired Nathaniel Hawthorne’s novel The House of the Seven Gables.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Salem+Maritime+National+Historical+Park%2C+160+Derby+Street%2C+Salem%2C+MA+01970" target="_blank" rel="noopener noreferrer">Salem Maritime National Historical Park — 160 Derby Street, Salem, MA 01970</a> · <a class="text-link" href="https://www.nps.gov/sama/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=House+of+the+Seven+Gables%2C+115+Derby+Street%2C+Salem%2C+MA+01970" target="_blank" rel="noopener noreferrer">House of the Seven Gables — 115 Derby Street, Salem, MA 01970</a> · <a class="text-link" href="https://www.7gables.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Salem+Maritime+National+Historical+Park+and+House+of+the+Seven+Gables+Salem%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Maritime</li><li>Museum</li><li>Coastal</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-23" data-tags="history, colonial, walking-tour, day-trip">
+  <h3><a href="salem-1692-the-witch-house-and-witch-trials-memorial/">Salem 1692: The Witch House &amp; Witch Trials Memorial</a></h3>
+  <p class="adventure-meta">Salem, MA · About 1 hr 45 min total driving from Weymouth</p>
+  <p>Tour the home of Judge Jonathan Corwin, the only Salem structure still standing with direct ties to the 1692 witch trials. Then visit the Salem Witch Trials Memorial, dedicated in 1992, with twenty granite benches inscribed with the names of the victims.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=The+Witch+House%2C+310+1%2F2+Essex+Street%2C+Salem%2C+MA+01970" target="_blank" rel="noopener noreferrer">The Witch House — 310 1/2 Essex Street, Salem, MA 01970</a> · <a class="text-link" href="https://www.thewitchhouse.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Salem+Witch+Trials+Memorial%2C+24+Liberty+Street%2C+Salem%2C+MA+01970" target="_blank" rel="noopener noreferrer">Salem Witch Trials Memorial — 24 Liberty Street, Salem, MA 01970</a> · <a class="text-link" href="https://www.salem.org/listing/witch-trials-memorial/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Salem+1692%3A+The+Witch+House+and+Witch+Trials+Memorial+Salem%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Colonial</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-24" data-tags="history, museum, walking-tour, day-trip">
+  <h3><a href="lowell-national-historical-park/">Lowell National Historical Park</a></h3>
+  <p class="adventure-meta">Lowell, MA · About 2 hr 15 min total driving from Weymouth</p>
+  <p>Explore the story of Lowell’s water-powered textile mills, the first successful planned industrial city in the United States, including the Boott Cotton Mills Museum, one of the best, most-intact complexes of cotton mills from Lowell’s 19th-century heyday.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Lowell+National+Historical+Park+Visitor+Center%2C+246+Market+Street%2C+Lowell%2C+MA+01852" target="_blank" rel="noopener noreferrer">Lowell National Historical Park Visitor Center — 246 Market Street, Lowell, MA 01852</a> · <a class="text-link" href="https://www.nps.gov/lowe/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Boott+Cotton+Mills+Museum%2C+115+John+Street%2C+Lowell%2C+MA+01852" target="_blank" rel="noopener noreferrer">Boott Cotton Mills Museum — 115 John Street, Lowell, MA 01852</a> · <a class="text-link" href="https://www.nps.gov/lowe/planyourvisit/boott-cotton-mills-museum.htm" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Lowell+National+Historical+Park+Lowell%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Museum</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-25" data-tags="history, maritime, museum, coastal, day-trip">
+  <h3><a href="new-bedford-whaling-national-historical-park-and-whaling-museum/">New Bedford Whaling National Historical Park &amp; Whaling Museum</a></h3>
+  <p class="adventure-meta">New Bedford, MA · About 2 hr 20 min total driving from Weymouth</p>
+  <p>Start at the park’s visitor center, then tour the New Bedford Whaling Museum, which documents the history of the city’s whaling industry and its people.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=New+Bedford+Whaling+National+Historical+Park+Visitor+Center%2C+33+William+Street%2C+New+Bedford%2C+MA+02740" target="_blank" rel="noopener noreferrer">New Bedford Whaling National Historical Park Visitor Center — 33 William Street, New Bedford, MA 02740</a> · <a class="text-link" href="https://www.nps.gov/nebe/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=New+Bedford+Whaling+Museum%2C+18+Johnny+Cake+Hill%2C+New+Bedford%2C+MA+02740" target="_blank" rel="noopener noreferrer">New Bedford Whaling Museum — 18 Johnny Cake Hill, New Bedford, MA 02740</a> · <a class="text-link" href="https://www.whalingmuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=New+Bedford+Whaling+National+Historical+Park+and+Whaling+Museum+New+Bedford%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Maritime</li><li>Museum</li><li>Coastal</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-26" data-tags="history, maritime, museum, coastal, day-trip">
+  <h3><a href="battleship-cove/">Battleship Cove</a></h3>
+  <p class="adventure-meta">Fall River, MA · About 2 hr total driving from Weymouth</p>
+  <p>Tour USS Massachusetts, a South Dakota-class battleship, and the destroyer USS Joseph P. Kennedy Jr., both National Historic Landmarks in Fall River.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Battleship+Cove%2C+5+Water+Street%2C+Fall+River%2C+MA+02721" target="_blank" rel="noopener noreferrer">Battleship Cove — 5 Water Street, Fall River, MA 02721</a> · <a class="text-link" href="https://www.battleshipcove.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Battleship+Cove+Fall+River%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Maritime</li><li>Museum</li><li>Coastal</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-27" data-tags="history, colonial, museum, walking-tour, day-trip">
+  <h3><a href="providence-roger-williams-national-memorial-and-john-brown-house/">Providence: Roger Williams National Memorial &amp; John Brown House</a></h3>
+  <p class="adventure-meta">Providence, RI · About 2 hr 5 min total driving from Weymouth</p>
+  <p>Visit Roger Williams National Memorial, where Williams founded Providence in 1636 near a freshwater spring as a refuge for freedom of conscience. Then tour the John Brown House, Providence’s first mansion, built from 1786 to 1788 for the merchant John Brown.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Roger+Williams+National+Memorial%2C+282+North+Main+Street%2C+Providence%2C+RI+02903" target="_blank" rel="noopener noreferrer">Roger Williams National Memorial — 282 North Main Street, Providence, RI 02903</a> · <a class="text-link" href="https://www.nps.gov/rowi/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=John+Brown+House+Museum%2C+52+Power+Street%2C+Providence%2C+RI+02906" target="_blank" rel="noopener noreferrer">John Brown House Museum — 52 Power Street, Providence, RI 02906</a> · <a class="text-link" href="https://www.rihs.org/locations/the-john-brown-house-museum/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Providence%3A+Roger+Williams+National+Memorial+and+John+Brown+House+Providence%2C+RI" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Colonial</li><li>Museum</li><li>Walking tour</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-28" data-tags="history, colonial, museum, gardens, day-trip">
+  <h3><a href="sandwich-hoxie-house-glass-museum-and-heritage-museums/">Sandwich: Hoxie House, Glass Museum &amp; Heritage Museums</a></h3>
+  <p class="adventure-meta">Sandwich, MA · About 2 hr 10 min total driving from Weymouth</p>
+  <p>Tour Hoxie House, a saltbox built about 1675 and probably the oldest on Cape Cod, then see the Sandwich glass made by the Boston &amp; Sandwich Glass Factory, which began in 1825. Finish at Heritage Museums &amp; Gardens, with antique cars, a 1908 carousel and gardens.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hoxie+House+Museum%2C+18+Water+Street%2C+Sandwich%2C+MA+02563" target="_blank" rel="noopener noreferrer">Hoxie House Museum — 18 Water Street, Sandwich, MA 02563</a> · <a class="text-link" href="https://sandwichhistory.org/hoxie-house-museum/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sandwich+Glass+Museum%2C+129+Main+Street%2C+Sandwich%2C+MA+02563" target="_blank" rel="noopener noreferrer">Sandwich Glass Museum — 129 Main Street, Sandwich, MA 02563</a> · <a class="text-link" href="https://sandwichglassmuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Heritage+Museums+%26+Gardens%2C+67+Grove+Street%2C+Sandwich%2C+MA+02563" target="_blank" rel="noopener noreferrer">Heritage Museums &amp; Gardens — 67 Grove Street, Sandwich, MA 02563</a> · <a class="text-link" href="https://heritagemuseumsandgardens.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Sandwich%3A+Hoxie+House%2C+Glass+Museum+and+Heritage+Museums+Sandwich%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Colonial</li><li>Museum</li><li>Gardens</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-29" data-tags="history, presidential, maritime, museum, day-trip">
+  <h3><a href="hyannis-jfk-hyannis-museum-and-cape-cod-maritime-museum/">Hyannis: JFK Hyannis Museum &amp; Cape Cod Maritime Museum</a></h3>
+  <p class="adventure-meta">Hyannis, MA · About 2 hr 45 min total driving from Weymouth</p>
+  <p>Learn about President Kennedy’s deep connection to Cape Cod at the JFK Hyannis Museum, then explore the maritime traditions of Cape Cod and the Islands at the Cape Cod Maritime Museum.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=JFK+Hyannis+Museum%2C+397+Main+Street%2C+Hyannis%2C+MA+02601" target="_blank" rel="noopener noreferrer">JFK Hyannis Museum — 397 Main Street, Hyannis, MA 02601</a> · <a class="text-link" href="https://jfkhyannismuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cape+Cod+Maritime+Museum%2C+135+South+Street%2C+Hyannis%2C+MA+02601" target="_blank" rel="noopener noreferrer">Cape Cod Maritime Museum — 135 South Street, Hyannis, MA 02601</a> · <a class="text-link" href="https://www.capecodmaritimemuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Hyannis%3A+JFK+Hyannis+Museum+and+Cape+Cod+Maritime+Museum+Hyannis%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Presidential</li><li>Maritime</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-30" data-tags="history, revolutionary-war, colonial, maritime, museum, day-trip">
+  <h3><a href="custom-house-maritime-museum/">Custom House Maritime Museum</a></h3>
+  <p class="adventure-meta">Newburyport, MA · About 2 hr 35 min total driving from Weymouth</p>
+  <p>Visit the museum in Newburyport’s Custom House, with exhibitions on Native American history, Newburyport’s settlement and colonial period, the Revolutionary War, and maritime and Coast Guard history.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Custom+House+Maritime+Museum%2C+25+Water+Street%2C+Newburyport%2C+MA+01950" target="_blank" rel="noopener noreferrer">Custom House Maritime Museum — 25 Water Street, Newburyport, MA 01950</a> · <a class="text-link" href="https://www.customhousemaritimemuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Custom+House+Maritime+Museum+Newburyport%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Colonial</li><li>Maritime</li><li>Museum</li><li>Day trip</li></ul>
+
+</article><article class="adventure-card" id="adventure-31" data-tags="history, maritime, museum, coastal, day-trip">
+  <h3><a href="gloucester-cape-ann-museum-and-hammond-castle/">Gloucester: Cape Ann Museum &amp; Hammond Castle</a></h3>
+  <p class="adventure-meta">Gloucester, MA · About 2 hr 45 min total driving from Weymouth</p>
+  <p>See the world’s largest Fitz Henry Lane collection and galleries on Gloucester’s fishing industry and granite quarrying at the Cape Ann Museum. Then tour Hammond Castle, built from 1926 to 1929 by John Hays Hammond Jr. as his home, laboratory and museum.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cape+Ann+Museum%2C+27+Pleasant+Street%2C+Gloucester%2C+MA+01930" target="_blank" rel="noopener noreferrer">Cape Ann Museum — 27 Pleasant Street, Gloucester, MA 01930</a> · <a class="text-link" href="https://www.capeannmuseum.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hammond+Castle+Museum%2C+80+Hesperus+Avenue%2C+Gloucester%2C+MA+01930" target="_blank" rel="noopener noreferrer">Hammond Castle Museum — 80 Hesperus Avenue, Gloucester, MA 01930</a> · <a class="text-link" href="https://www.hammondcastle.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Gloucester%3A+Cape+Ann+Museum+and+Hammond+Castle+Gloucester%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Maritime</li><li>Museum</li><li>Coastal</li><li>Day trip</li></ul>
+
+</article>
+
+      <div class="section-heading" id="weekend-getaways">
+        <h2>Weekend getaways</h2>
+      </div>
+      <p class="weekend-intro">Each weekend getaway includes recommended hotels and one or two adventures.</p>
+      <ul class="stacked-list weekend-toc">
+        <li><a href="#weekend-1">Newport, RI</a></li>
+<li><a href="#weekend-2">Mystic &amp; Groton, CT</a></li>
+<li><a href="#weekend-3">Provincetown, MA</a></li>
+<li><a href="#weekend-4">Portsmouth, NH</a></li>
+<li><a href="#weekend-5">Springfield &amp; Deerfield, MA</a></li>
+<li><a href="#weekend-6">Sturbridge, MA</a></li>
+      </ul>
+      <article class="weekend-card" id="weekend-1"><h3>Newport, RI</h3><p class="adventure-meta">Base: Newport, RI · Hotel nights: Friday, Saturday</p><p>Recommended hotel: Hotel Viking</p><article class="adventure-card" id="adventure-32" data-tags="history, colonial, coastal, walking-tour, overnight">
+  <h4><a href="touro-synagogue-and-fort-adams/">Touro Synagogue &amp; Fort Adams</a></h4>
+  <p class="adventure-meta">Newport, RI · About 3 hr 35 min total driving from Weymouth</p>
+  <p>Visit Touro Synagogue, dedicated in 1763 and a National Historic Site since 1946. Then tour Fort Adams, America’s largest coastal fortress, built from 1824 to 1857.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Touro+Synagogue+National+Historic+Site%2C+85+Touro+Street%2C+Newport%2C+RI+02840" target="_blank" rel="noopener noreferrer">Touro Synagogue National Historic Site — 85 Touro Street, Newport, RI 02840</a> · <a class="text-link" href="https://www.nps.gov/tosy/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Fort+Adams+State+Park%2C+90+Fort+Adams+Drive%2C+Newport%2C+RI+02840" target="_blank" rel="noopener noreferrer">Fort Adams State Park — 90 Fort Adams Drive, Newport, RI 02840</a> · <a class="text-link" href="https://fortadams.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Touro+Synagogue+and+Fort+Adams+Newport%2C+RI" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Colonial</li><li>Coastal</li><li>Walking tour</li><li>Overnight</li></ul>
+
+</article></article><article class="weekend-card" id="weekend-2"><h3>Mystic &amp; Groton, CT</h3><p class="adventure-meta">Base: Mystic, CT · Hotel nights: Friday, Saturday</p><p>Recommended hotel: Whaler’s Inn</p><article class="adventure-card" id="adventure-33" data-tags="history, maritime, museum, coastal, overnight">
+  <h4><a href="mystic-seaport-museum/">Mystic Seaport Museum</a></h4>
+  <p class="adventure-meta">Mystic, CT · About 4 hr 5 min total driving from Weymouth</p>
+  <p>Explore a waterfront maritime museum that preserves the Charles W. Morgan, built in New Bedford in 1841 and the world’s only surviving wooden whaleship.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Mystic+Seaport+Museum%2C+75+Greenmanville+Avenue%2C+Mystic%2C+CT+06355" target="_blank" rel="noopener noreferrer">Mystic Seaport Museum — 75 Greenmanville Avenue, Mystic, CT 06355</a> · <a class="text-link" href="https://mysticseaport.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Mystic+Seaport+Museum+Mystic%2C+CT" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Maritime</li><li>Museum</li><li>Coastal</li><li>Overnight</li></ul>
+
+</article><article class="adventure-card" id="adventure-34" data-tags="history, revolutionary-war, maritime, museum, overnight">
+  <h4><a href="submarine-force-museum-and-fort-griswold-battlefield/">Submarine Force Museum &amp; Fort Griswold Battlefield</a></h4>
+  <p class="adventure-meta">Groton, CT · About 4 hr 25 min total driving from Weymouth</p>
+  <p>Visit the Submarine Force Museum and Historic Ship USS Nautilus, the world’s first nuclear-powered submarine. Then see Fort Griswold Battlefield State Park, site of the largest Revolutionary War battle in Connecticut, where British forces led by Benedict Arnold captured the fort on September 6, 1781.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Submarine+Force+Museum+%28USS+Nautilus%29%2C+1+Crystal+Lake+Road%2C+Groton%2C+CT+06340" target="_blank" rel="noopener noreferrer">Submarine Force Museum (USS Nautilus) — 1 Crystal Lake Road, Groton, CT 06340</a> · <a class="text-link" href="https://ussnautilus.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Fort+Griswold+Battlefield+State+Park%2C+57+Monument+Street%2C+Groton%2C+CT+06340" target="_blank" rel="noopener noreferrer">Fort Griswold Battlefield State Park — 57 Monument Street, Groton, CT 06340</a> · <a class="text-link" href="https://ctparks.com/parks/fort-griswold-battlefield-state-park" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Submarine+Force+Museum+and+Fort+Griswold+Battlefield+Groton%2C+CT" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Revolutionary War</li><li>Maritime</li><li>Museum</li><li>Overnight</li></ul>
+
+</article></article><article class="weekend-card" id="weekend-3"><h3>Provincetown, MA</h3><p class="adventure-meta">Base: Provincetown, MA · Hotel nights: Friday, Saturday</p><p>Recommended hotel: Crowne Pointe Hotel &amp; Spa</p><article class="adventure-card" id="adventure-35" data-tags="history, pilgrim, museum, coastal, overnight">
+  <h4><a href="pilgrim-monument-and-provincetown-museum/">Pilgrim Monument &amp; Provincetown Museum</a></h4>
+  <p class="adventure-meta">Provincetown, MA · About 5 hr total driving from Weymouth</p>
+  <p>Climb the 252-foot Pilgrim Monument, the tallest all-granite tower in the U.S., and explore the museum at the site of the Mayflower Pilgrims’ first landing in the New World in 1620.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Pilgrim+Monument+%26+Provincetown+Museum%2C+1+High+Pole+Hill+Road%2C+Provincetown%2C+MA+02657" target="_blank" rel="noopener noreferrer">Pilgrim Monument &amp; Provincetown Museum — 1 High Pole Hill Road, Provincetown, MA 02657</a> · <a class="text-link" href="https://www.pilgrim-monument.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Pilgrim+Monument+and+Provincetown+Museum+Provincetown%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Pilgrim</li><li>Museum</li><li>Coastal</li><li>Overnight</li></ul>
+
+</article></article><article class="weekend-card" id="weekend-4"><h3>Portsmouth, NH</h3><p class="adventure-meta">Base: Portsmouth, NH · Hotel nights: Friday, Saturday</p><p>Recommended hotel: Sheraton Portsmouth Harborside Hotel</p><article class="adventure-card" id="adventure-36" data-tags="history, museum, gardens, walking-tour, overnight">
+  <h4><a href="strawbery-banke-museum/">Strawbery Banke Museum</a></h4>
+  <p class="adventure-meta">Portsmouth, NH · About 3 hr 20 min total driving from Weymouth</p>
+  <p>Walk a nearly 10-acre outdoor living-history museum in Portsmouth’s Puddle Dock neighborhood, with historic houses on their original sites that show daily life from 1777 to 1955.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Strawbery+Banke+Museum%2C+14+Hancock+Street%2C+Portsmouth%2C+NH+03801" target="_blank" rel="noopener noreferrer">Strawbery Banke Museum — 14 Hancock Street, Portsmouth, NH 03801</a> · <a class="text-link" href="https://www.strawberybanke.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Strawbery+Banke+Museum+Portsmouth%2C+NH" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Museum</li><li>Gardens</li><li>Walking tour</li><li>Overnight</li></ul>
+
+</article></article><article class="weekend-card" id="weekend-5"><h3>Springfield &amp; Deerfield, MA</h3><p class="adventure-meta">Base: Springfield or Deerfield, MA · Hotel nights: Friday, Saturday</p><p>Recommended hotels: Sheraton Springfield Monarch Place Hotel, Deerfield Inn</p><article class="adventure-card" id="adventure-37" data-tags="history, museum, overnight">
+  <h4><a href="springfield-armory-national-historic-site/">Springfield Armory National Historic Site</a></h4>
+  <p class="adventure-meta">Springfield, MA · About 4 hr 25 min total driving from Weymouth</p>
+  <p>Visit the site of the nation’s first armory, home to the world’s largest historic U.S. military small arms collection.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Springfield+Armory+National+Historic+Site%2C+1+Armory+Square%2C+Springfield%2C+MA+01105" target="_blank" rel="noopener noreferrer">Springfield Armory National Historic Site — 1 Armory Square, Springfield, MA 01105</a> · <a class="text-link" href="https://www.nps.gov/spar/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Springfield+Armory+National+Historic+Site+Springfield%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Museum</li><li>Overnight</li></ul>
+
+</article><article class="adventure-card" id="adventure-38" data-tags="history, museum, walking-tour, overnight">
+  <h4><a href="historic-deerfield/">Historic Deerfield</a></h4>
+  <p class="adventure-meta">Deerfield, MA · About 5 hr 35 min total driving from Weymouth</p>
+  <p>Walk Old Deerfield, one of the best-preserved villages and rural landscapes in North America, and visit the Flynt Center. The historic houses are open seasonally.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Historic+Deerfield%2C+84+Old+Main+Street%2C+Deerfield%2C+MA+01342" target="_blank" rel="noopener noreferrer">Historic Deerfield — 84 Old Main Street, Deerfield, MA 01342</a> · <a class="text-link" href="https://historic-deerfield.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Historic+Deerfield+Deerfield%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Museum</li><li>Walking tour</li><li>Overnight</li></ul>
+
+</article></article><article class="weekend-card" id="weekend-6"><h3>Sturbridge, MA</h3><p class="adventure-meta">Base: Sturbridge, MA · Hotel nights: Friday, Saturday</p><p>Recommended hotel: Publick House Historic Inn</p><article class="adventure-card" id="adventure-39" data-tags="history, museum, walking-tour, overnight">
+  <h4><a href="old-sturbridge-village/">Old Sturbridge Village</a></h4>
+  <p class="adventure-meta">Sturbridge, MA · About 3 hr 10 min total driving from Weymouth</p>
+  <p>Step into an 1830s New England living-history museum.</p>
+
+<ul class="map-stops">
+  <li><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Old+Sturbridge+Village%2C+1+Old+Sturbridge+Village+Road%2C+Sturbridge%2C+MA+01566" target="_blank" rel="noopener noreferrer">Old Sturbridge Village — 1 Old Sturbridge Village Road, Sturbridge, MA 01566</a> · <a class="text-link" href="https://www.osv.org/" target="_blank" rel="noopener noreferrer">Learn more</a></li>
+</ul>
+<p><a class="text-link" href="https://www.youtube.com/results?search_query=Old+Sturbridge+Village+Sturbridge%2C+MA" rel="noopener noreferrer" target="_blank">Videos on YouTube</a></p>
+<ul class="tag-chips" aria-label="Activity tags"><li>History</li><li>Museum</li><li>Walking tour</li><li>Overnight</li></ul>
+
+</article></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 Tim Bootle. All rights reserved.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+<script src="filter.js"></script>
+</body>
+</html>

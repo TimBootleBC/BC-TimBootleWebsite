@@ -1,0 +1,656 @@
+{
+  "1": [
+    {
+      "name": "Adams National Historical Park Visitor Center",
+      "address": "1250 Hancock Street, Quincy, MA 02169",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Adams+National+Historical+Park+Visitor+Center%2C+1250+Hancock+Street%2C+Quincy%2C+MA+02169",
+      "label": "Adams National Historical Park Visitor Center — 1250 Hancock Street, Quincy, MA 02169",
+      "learn_more": "https://www.nps.gov/adam/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "United First Parish Church (Church of the Presidents)",
+      "address": "1306 Hancock Street, Quincy, MA 02169",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=United+First+Parish+Church+%28Church+of+the+Presidents%29%2C+1306+Hancock+Street%2C+Quincy%2C+MA+02169",
+      "label": "United First Parish Church (Church of the Presidents) — 1306 Hancock Street, Quincy, MA 02169",
+      "learn_more": "https://ufpc.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "2": [
+    {
+      "name": "Abigail Adams Birthplace",
+      "address": "180 Norton Street, Weymouth, MA 02191",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Abigail+Adams+Birthplace%2C+180+Norton+Street%2C+Weymouth%2C+MA+02191",
+      "label": "Abigail Adams Birthplace — 180 Norton Street, Weymouth, MA 02191",
+      "learn_more": "https://abigailadamsbirthplace.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Sylvanus Thayer Birthplace",
+      "address": "786 Washington Street, Braintree, MA 02184",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sylvanus+Thayer+Birthplace%2C+786+Washington+Street%2C+Braintree%2C+MA+02184",
+      "label": "Sylvanus Thayer Birthplace — 786 Washington Street, Braintree, MA 02184",
+      "learn_more": "https://braintree-historical.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "3": [
+    {
+      "name": "United States Naval Shipbuilding Museum (USS Salem)",
+      "address": "549 South Street, Pier 3, Quincy, MA 02169",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=United+States+Naval+Shipbuilding+Museum+%28USS+Salem%29%2C+549+South+Street%2C+Pier+3%2C+Quincy%2C+MA+02169",
+      "label": "United States Naval Shipbuilding Museum (USS Salem) — 549 South Street, Pier 3, Quincy, MA 02169",
+      "learn_more": "https://uss-salem.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "4": [
+    {
+      "name": "Old Ship Church",
+      "address": "90 Main Street, Hingham, MA 02043",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old+Ship+Church%2C+90+Main+Street%2C+Hingham%2C+MA+02043",
+      "label": "Old Ship Church — 90 Main Street, Hingham, MA 02043",
+      "learn_more": "https://oldshipchurch.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "World’s End",
+      "address": "250 Martin’s Lane, Hingham, MA 02043",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=World%E2%80%99s+End%2C+250+Martin%E2%80%99s+Lane%2C+Hingham%2C+MA+02043",
+      "label": "World’s End — 250 Martin’s Lane, Hingham, MA 02043",
+      "learn_more": "https://thetrustees.org/place/worlds-end-hingham/",
+      "learn_more_source": "official"
+    }
+  ],
+  "5": [
+    {
+      "name": "Hull Lifesaving Museum",
+      "address": "1117 Nantasket Avenue, Hull, MA 02045",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hull+Lifesaving+Museum%2C+1117+Nantasket+Avenue%2C+Hull%2C+MA+02045",
+      "label": "Hull Lifesaving Museum — 1117 Nantasket Avenue, Hull, MA 02045",
+      "learn_more": "https://hulllifesavingmuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "6": [
+    {
+      "name": "Fairbanks House",
+      "address": "511 East Street, Dedham, MA 02026",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fairbanks+House%2C+511+East+Street%2C+Dedham%2C+MA+02026",
+      "label": "Fairbanks House — 511 East Street, Dedham, MA 02026",
+      "learn_more": "https://www.fairbankshouse.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "7": [
+    {
+      "name": "John F. Kennedy Presidential Library and Museum",
+      "address": "220 Morrissey Boulevard, Boston, MA 02125",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=John+F.+Kennedy+Presidential+Library+and+Museum%2C+220+Morrissey+Boulevard%2C+Boston%2C+MA+02125",
+      "label": "John F. Kennedy Presidential Library and Museum — 220 Morrissey Boulevard, Boston, MA 02125",
+      "learn_more": "https://www.jfklibrary.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "8": [
+    {
+      "name": "John F. Kennedy National Historic Site",
+      "address": "83 Beals Street, Brookline, MA 02446",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=John+F.+Kennedy+National+Historic+Site%2C+83+Beals+Street%2C+Brookline%2C+MA+02446",
+      "label": "John F. Kennedy National Historic Site — 83 Beals Street, Brookline, MA 02446",
+      "learn_more": "https://www.nps.gov/jofi/",
+      "learn_more_source": "official"
+    }
+  ],
+  "9": [
+    {
+      "name": "Dorchester Heights National Historic Site",
+      "address": "1 Thomas Park, Boston, MA 02127",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Dorchester+Heights+National+Historic+Site%2C+1+Thomas+Park%2C+Boston%2C+MA+02127",
+      "label": "Dorchester Heights National Historic Site — 1 Thomas Park, Boston, MA 02127",
+      "learn_more": "https://www.nps.gov/bost/learn/historyculture/dohe.htm",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Fort Independence (Castle Island)",
+      "address": "2010 William J. Day Boulevard, Boston, MA 02127",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+Independence+%28Castle+Island%29%2C+2010+William+J.+Day+Boulevard%2C+Boston%2C+MA+02127",
+      "label": "Fort Independence (Castle Island) — 2010 William J. Day Boulevard, Boston, MA 02127",
+      "learn_more": "https://www.mass.gov/locations/castle-island-pleasure-bay-m-street-beach-and-carson-beach",
+      "learn_more_source": "official"
+    }
+  ],
+  "10": [
+    {
+      "name": "Old State House",
+      "address": "206 Washington Street, Boston, MA 02109",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old+State+House%2C+206+Washington+Street%2C+Boston%2C+MA+02109",
+      "label": "Old State House — 206 Washington Street, Boston, MA 02109",
+      "learn_more": "https://revolutionaryspaces.org/discover/old-state-house/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Old South Meeting House",
+      "address": "310 Washington Street, Boston, MA 02108",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old+South+Meeting+House%2C+310+Washington+Street%2C+Boston%2C+MA+02108",
+      "label": "Old South Meeting House — 310 Washington Street, Boston, MA 02108",
+      "learn_more": "https://revolutionaryspaces.org/discover/old-south-meeting-house/",
+      "learn_more_source": "official"
+    }
+  ],
+  "11": [
+    {
+      "name": "Paul Revere House",
+      "address": "19 North Square, Boston, MA 02113",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Paul+Revere+House%2C+19+North+Square%2C+Boston%2C+MA+02113",
+      "label": "Paul Revere House — 19 North Square, Boston, MA 02113",
+      "learn_more": "https://www.paulreverehouse.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Old North Church & Historic Site",
+      "address": "193 Salem Street, Boston, MA 02113",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old+North+Church+%26+Historic+Site%2C+193+Salem+Street%2C+Boston%2C+MA+02113",
+      "label": "Old North Church & Historic Site — 193 Salem Street, Boston, MA 02113",
+      "learn_more": "https://www.oldnorth.com/",
+      "learn_more_source": "official"
+    }
+  ],
+  "12": [
+    {
+      "name": "USS Constitution Museum",
+      "address": "1 Constitution Road, Charlestown, MA 02129",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=USS+Constitution+Museum%2C+1+Constitution+Road%2C+Charlestown%2C+MA+02129",
+      "label": "USS Constitution Museum — 1 Constitution Road, Charlestown, MA 02129",
+      "learn_more": "https://ussconstitutionmuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Bunker Hill Monument",
+      "address": "43 Monument Square, Charlestown, MA 02129",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bunker+Hill+Monument%2C+43+Monument+Square%2C+Charlestown%2C+MA+02129",
+      "label": "Bunker Hill Monument — 43 Monument Square, Charlestown, MA 02129",
+      "learn_more": "https://www.nps.gov/bost/learn/historyculture/bhm.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "13": [
+    {
+      "name": "Boston Tea Party Ships & Museum",
+      "address": "306 Congress Street, Boston, MA 02210",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Boston+Tea+Party+Ships+%26+Museum%2C+306+Congress+Street%2C+Boston%2C+MA+02210",
+      "label": "Boston Tea Party Ships & Museum — 306 Congress Street, Boston, MA 02210",
+      "learn_more": "https://www.bostonteapartyship.com/",
+      "learn_more_source": "official"
+    }
+  ],
+  "14": [
+    {
+      "name": "Museum of African American History",
+      "address": "46 Joy Street, Boston, MA 02114",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Museum+of+African+American+History%2C+46+Joy+Street%2C+Boston%2C+MA+02114",
+      "label": "Museum of African American History — 46 Joy Street, Boston, MA 02114",
+      "learn_more": "https://www.maah.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "15": [
+    {
+      "name": "Longfellow House – Washington’s Headquarters National Historic Site",
+      "address": "105 Brattle Street, Cambridge, MA 02138",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Longfellow+House+%E2%80%93+Washington%E2%80%99s+Headquarters+National+Historic+Site%2C+105+Brattle+Street%2C+Cambridge%2C+MA+02138",
+      "label": "Longfellow House – Washington’s Headquarters National Historic Site — 105 Brattle Street, Cambridge, MA 02138",
+      "learn_more": "https://www.nps.gov/long/",
+      "learn_more_source": "official"
+    }
+  ],
+  "16": [
+    {
+      "name": "Museum of Fine Arts, Boston",
+      "address": "465 Huntington Avenue, Boston, MA 02115",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Museum+of+Fine+Arts%2C+Boston%2C+465+Huntington+Avenue%2C+Boston%2C+MA+02115",
+      "label": "Museum of Fine Arts, Boston — 465 Huntington Avenue, Boston, MA 02115",
+      "learn_more": "https://www.mfa.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Isabella Stewart Gardner Museum",
+      "address": "25 Evans Way, Boston, MA 02115",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Isabella+Stewart+Gardner+Museum%2C+25+Evans+Way%2C+Boston%2C+MA+02115",
+      "label": "Isabella Stewart Gardner Museum — 25 Evans Way, Boston, MA 02115",
+      "learn_more": "https://www.gardnermuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "17": [
+    {
+      "name": "Buckman Tavern",
+      "address": "1 Bedford Street, Lexington, MA 02420",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Buckman+Tavern%2C+1+Bedford+Street%2C+Lexington%2C+MA+02420",
+      "label": "Buckman Tavern — 1 Bedford Street, Lexington, MA 02420",
+      "learn_more": "https://www.lexingtonhistory.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Minute Man National Historical Park – Battle Road Visitor Center",
+      "address": "250 North Great Road, Lincoln, MA 01773",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Minute+Man+National+Historical+Park+%E2%80%93+Battle+Road+Visitor+Center%2C+250+North+Great+Road%2C+Lincoln%2C+MA+01773",
+      "label": "Minute Man National Historical Park – Battle Road Visitor Center — 250 North Great Road, Lincoln, MA 01773",
+      "learn_more": "https://www.nps.gov/mima/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Minute Man National Historical Park – North Bridge Visitor Center",
+      "address": "174 Liberty Street, Concord, MA 01742",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Minute+Man+National+Historical+Park+%E2%80%93+North+Bridge+Visitor+Center%2C+174+Liberty+Street%2C+Concord%2C+MA+01742",
+      "label": "Minute Man National Historical Park – North Bridge Visitor Center — 174 Liberty Street, Concord, MA 01742",
+      "learn_more": "https://www.nps.gov/mima/planyourvisit/north-bridge-visitor-center.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "18": [
+    {
+      "name": "Concord Museum",
+      "address": "53 Cambridge Turnpike, Concord, MA 01742",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Concord+Museum%2C+53+Cambridge+Turnpike%2C+Concord%2C+MA+01742",
+      "label": "Concord Museum — 53 Cambridge Turnpike, Concord, MA 01742",
+      "learn_more": "https://concordmuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Orchard House",
+      "address": "399 Lexington Road, Concord, MA 01742",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Orchard+House%2C+399+Lexington+Road%2C+Concord%2C+MA+01742",
+      "label": "Orchard House — 399 Lexington Road, Concord, MA 01742",
+      "learn_more": "https://louisamayalcott.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Walden Pond State Reservation",
+      "address": "915 Walden Street, Concord, MA 01742",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Walden+Pond+State+Reservation%2C+915+Walden+Street%2C+Concord%2C+MA+01742",
+      "label": "Walden Pond State Reservation — 915 Walden Street, Concord, MA 01742",
+      "learn_more": "https://www.mass.gov/locations/walden-pond-state-reservation",
+      "learn_more_source": "official"
+    }
+  ],
+  "19": [
+    {
+      "name": "Plimoth Patuxet Museums",
+      "address": "137 Warren Avenue, Plymouth, MA 02360",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Plimoth+Patuxet+Museums%2C+137+Warren+Avenue%2C+Plymouth%2C+MA+02360",
+      "label": "Plimoth Patuxet Museums — 137 Warren Avenue, Plymouth, MA 02360",
+      "learn_more": "https://plimoth.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "20": [
+    {
+      "name": "Plymouth Rock (Pilgrim Memorial State Park)",
+      "address": "79 Water Street, Plymouth, MA 02360",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Plymouth+Rock+%28Pilgrim+Memorial+State+Park%29%2C+79+Water+Street%2C+Plymouth%2C+MA+02360",
+      "label": "Plymouth Rock (Pilgrim Memorial State Park) — 79 Water Street, Plymouth, MA 02360",
+      "learn_more": "https://www.mass.gov/locations/pilgrim-memorial-state-park",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Pilgrim Hall Museum",
+      "address": "75 Court Street, Plymouth, MA 02360",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Pilgrim+Hall+Museum%2C+75+Court+Street%2C+Plymouth%2C+MA+02360",
+      "label": "Pilgrim Hall Museum — 75 Court Street, Plymouth, MA 02360",
+      "learn_more": "https://www.pilgrimhall.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "21": [
+    {
+      "name": "Alden House Historic Site",
+      "address": "105 Alden Street, Duxbury, MA 02332",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Alden+House+Historic+Site%2C+105+Alden+Street%2C+Duxbury%2C+MA+02332",
+      "label": "Alden House Historic Site — 105 Alden Street, Duxbury, MA 02332",
+      "learn_more": "https://alden.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Myles Standish Monument State Reservation",
+      "address": "Crescent Street, Duxbury, MA 02332",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Myles+Standish+Monument+State+Reservation%2C+Crescent+Street%2C+Duxbury%2C+MA+02332",
+      "label": "Myles Standish Monument State Reservation — Crescent Street, Duxbury, MA 02332",
+      "learn_more": "https://www.mass.gov/locations/myles-standish-monument-state-reservation",
+      "learn_more_source": "official"
+    }
+  ],
+  "22": [
+    {
+      "name": "Salem Maritime National Historical Park",
+      "address": "160 Derby Street, Salem, MA 01970",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Salem+Maritime+National+Historical+Park%2C+160+Derby+Street%2C+Salem%2C+MA+01970",
+      "label": "Salem Maritime National Historical Park — 160 Derby Street, Salem, MA 01970",
+      "learn_more": "https://www.nps.gov/sama/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "House of the Seven Gables",
+      "address": "115 Derby Street, Salem, MA 01970",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=House+of+the+Seven+Gables%2C+115+Derby+Street%2C+Salem%2C+MA+01970",
+      "label": "House of the Seven Gables — 115 Derby Street, Salem, MA 01970",
+      "learn_more": "https://www.7gables.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "23": [
+    {
+      "name": "The Witch House",
+      "address": "310 1/2 Essex Street, Salem, MA 01970",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=The+Witch+House%2C+310+1%2F2+Essex+Street%2C+Salem%2C+MA+01970",
+      "label": "The Witch House — 310 1/2 Essex Street, Salem, MA 01970",
+      "learn_more": "https://www.thewitchhouse.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Salem Witch Trials Memorial",
+      "address": "24 Liberty Street, Salem, MA 01970",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Salem+Witch+Trials+Memorial%2C+24+Liberty+Street%2C+Salem%2C+MA+01970",
+      "label": "Salem Witch Trials Memorial — 24 Liberty Street, Salem, MA 01970",
+      "learn_more": "https://www.salem.org/listing/witch-trials-memorial/",
+      "learn_more_source": "official"
+    }
+  ],
+  "24": [
+    {
+      "name": "Lowell National Historical Park Visitor Center",
+      "address": "246 Market Street, Lowell, MA 01852",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Lowell+National+Historical+Park+Visitor+Center%2C+246+Market+Street%2C+Lowell%2C+MA+01852",
+      "label": "Lowell National Historical Park Visitor Center — 246 Market Street, Lowell, MA 01852",
+      "learn_more": "https://www.nps.gov/lowe/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Boott Cotton Mills Museum",
+      "address": "115 John Street, Lowell, MA 01852",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Boott+Cotton+Mills+Museum%2C+115+John+Street%2C+Lowell%2C+MA+01852",
+      "label": "Boott Cotton Mills Museum — 115 John Street, Lowell, MA 01852",
+      "learn_more": "https://www.nps.gov/lowe/planyourvisit/boott-cotton-mills-museum.htm",
+      "learn_more_source": "official"
+    }
+  ],
+  "25": [
+    {
+      "name": "New Bedford Whaling National Historical Park Visitor Center",
+      "address": "33 William Street, New Bedford, MA 02740",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=New+Bedford+Whaling+National+Historical+Park+Visitor+Center%2C+33+William+Street%2C+New+Bedford%2C+MA+02740",
+      "label": "New Bedford Whaling National Historical Park Visitor Center — 33 William Street, New Bedford, MA 02740",
+      "learn_more": "https://www.nps.gov/nebe/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "New Bedford Whaling Museum",
+      "address": "18 Johnny Cake Hill, New Bedford, MA 02740",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=New+Bedford+Whaling+Museum%2C+18+Johnny+Cake+Hill%2C+New+Bedford%2C+MA+02740",
+      "label": "New Bedford Whaling Museum — 18 Johnny Cake Hill, New Bedford, MA 02740",
+      "learn_more": "https://www.whalingmuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "26": [
+    {
+      "name": "Battleship Cove",
+      "address": "5 Water Street, Fall River, MA 02721",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Battleship+Cove%2C+5+Water+Street%2C+Fall+River%2C+MA+02721",
+      "label": "Battleship Cove — 5 Water Street, Fall River, MA 02721",
+      "learn_more": "https://www.battleshipcove.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "27": [
+    {
+      "name": "Roger Williams National Memorial",
+      "address": "282 North Main Street, Providence, RI 02903",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Roger+Williams+National+Memorial%2C+282+North+Main+Street%2C+Providence%2C+RI+02903",
+      "label": "Roger Williams National Memorial — 282 North Main Street, Providence, RI 02903",
+      "learn_more": "https://www.nps.gov/rowi/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "John Brown House Museum",
+      "address": "52 Power Street, Providence, RI 02906",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=John+Brown+House+Museum%2C+52+Power+Street%2C+Providence%2C+RI+02906",
+      "label": "John Brown House Museum — 52 Power Street, Providence, RI 02906",
+      "learn_more": "https://www.rihs.org/locations/the-john-brown-house-museum/",
+      "learn_more_source": "official"
+    }
+  ],
+  "28": [
+    {
+      "name": "Hoxie House Museum",
+      "address": "18 Water Street, Sandwich, MA 02563",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hoxie+House+Museum%2C+18+Water+Street%2C+Sandwich%2C+MA+02563",
+      "label": "Hoxie House Museum — 18 Water Street, Sandwich, MA 02563",
+      "learn_more": "https://sandwichhistory.org/hoxie-house-museum/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Sandwich Glass Museum",
+      "address": "129 Main Street, Sandwich, MA 02563",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sandwich+Glass+Museum%2C+129+Main+Street%2C+Sandwich%2C+MA+02563",
+      "label": "Sandwich Glass Museum — 129 Main Street, Sandwich, MA 02563",
+      "learn_more": "https://sandwichglassmuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Heritage Museums & Gardens",
+      "address": "67 Grove Street, Sandwich, MA 02563",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Heritage+Museums+%26+Gardens%2C+67+Grove+Street%2C+Sandwich%2C+MA+02563",
+      "label": "Heritage Museums & Gardens — 67 Grove Street, Sandwich, MA 02563",
+      "learn_more": "https://heritagemuseumsandgardens.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "29": [
+    {
+      "name": "JFK Hyannis Museum",
+      "address": "397 Main Street, Hyannis, MA 02601",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=JFK+Hyannis+Museum%2C+397+Main+Street%2C+Hyannis%2C+MA+02601",
+      "label": "JFK Hyannis Museum — 397 Main Street, Hyannis, MA 02601",
+      "learn_more": "https://jfkhyannismuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Cape Cod Maritime Museum",
+      "address": "135 South Street, Hyannis, MA 02601",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Cape+Cod+Maritime+Museum%2C+135+South+Street%2C+Hyannis%2C+MA+02601",
+      "label": "Cape Cod Maritime Museum — 135 South Street, Hyannis, MA 02601",
+      "learn_more": "https://www.capecodmaritimemuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "30": [
+    {
+      "name": "Custom House Maritime Museum",
+      "address": "25 Water Street, Newburyport, MA 01950",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Custom+House+Maritime+Museum%2C+25+Water+Street%2C+Newburyport%2C+MA+01950",
+      "label": "Custom House Maritime Museum — 25 Water Street, Newburyport, MA 01950",
+      "learn_more": "https://www.customhousemaritimemuseum.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "31": [
+    {
+      "name": "Cape Ann Museum",
+      "address": "27 Pleasant Street, Gloucester, MA 01930",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Cape+Ann+Museum%2C+27+Pleasant+Street%2C+Gloucester%2C+MA+01930",
+      "label": "Cape Ann Museum — 27 Pleasant Street, Gloucester, MA 01930",
+      "learn_more": "https://www.capeannmuseum.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Hammond Castle Museum",
+      "address": "80 Hesperus Avenue, Gloucester, MA 01930",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Hammond+Castle+Museum%2C+80+Hesperus+Avenue%2C+Gloucester%2C+MA+01930",
+      "label": "Hammond Castle Museum — 80 Hesperus Avenue, Gloucester, MA 01930",
+      "learn_more": "https://www.hammondcastle.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "32": [
+    {
+      "name": "Touro Synagogue National Historic Site",
+      "address": "85 Touro Street, Newport, RI 02840",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Touro+Synagogue+National+Historic+Site%2C+85+Touro+Street%2C+Newport%2C+RI+02840",
+      "label": "Touro Synagogue National Historic Site — 85 Touro Street, Newport, RI 02840",
+      "learn_more": "https://www.nps.gov/tosy/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Fort Adams State Park",
+      "address": "90 Fort Adams Drive, Newport, RI 02840",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+Adams+State+Park%2C+90+Fort+Adams+Drive%2C+Newport%2C+RI+02840",
+      "label": "Fort Adams State Park — 90 Fort Adams Drive, Newport, RI 02840",
+      "learn_more": "https://fortadams.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "33": [
+    {
+      "name": "Mystic Seaport Museum",
+      "address": "75 Greenmanville Avenue, Mystic, CT 06355",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mystic+Seaport+Museum%2C+75+Greenmanville+Avenue%2C+Mystic%2C+CT+06355",
+      "label": "Mystic Seaport Museum — 75 Greenmanville Avenue, Mystic, CT 06355",
+      "learn_more": "https://mysticseaport.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "34": [
+    {
+      "name": "Submarine Force Museum (USS Nautilus)",
+      "address": "1 Crystal Lake Road, Groton, CT 06340",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Submarine+Force+Museum+%28USS+Nautilus%29%2C+1+Crystal+Lake+Road%2C+Groton%2C+CT+06340",
+      "label": "Submarine Force Museum (USS Nautilus) — 1 Crystal Lake Road, Groton, CT 06340",
+      "learn_more": "https://ussnautilus.org/",
+      "learn_more_source": "official"
+    },
+    {
+      "name": "Fort Griswold Battlefield State Park",
+      "address": "57 Monument Street, Groton, CT 06340",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Fort+Griswold+Battlefield+State+Park%2C+57+Monument+Street%2C+Groton%2C+CT+06340",
+      "label": "Fort Griswold Battlefield State Park — 57 Monument Street, Groton, CT 06340",
+      "learn_more": "https://ctparks.com/parks/fort-griswold-battlefield-state-park",
+      "learn_more_source": "official"
+    }
+  ],
+  "35": [
+    {
+      "name": "Pilgrim Monument & Provincetown Museum",
+      "address": "1 High Pole Hill Road, Provincetown, MA 02657",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Pilgrim+Monument+%26+Provincetown+Museum%2C+1+High+Pole+Hill+Road%2C+Provincetown%2C+MA+02657",
+      "label": "Pilgrim Monument & Provincetown Museum — 1 High Pole Hill Road, Provincetown, MA 02657",
+      "learn_more": "https://www.pilgrim-monument.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "36": [
+    {
+      "name": "Strawbery Banke Museum",
+      "address": "14 Hancock Street, Portsmouth, NH 03801",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Strawbery+Banke+Museum%2C+14+Hancock+Street%2C+Portsmouth%2C+NH+03801",
+      "label": "Strawbery Banke Museum — 14 Hancock Street, Portsmouth, NH 03801",
+      "learn_more": "https://www.strawberybanke.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "37": [
+    {
+      "name": "Springfield Armory National Historic Site",
+      "address": "1 Armory Square, Springfield, MA 01105",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Springfield+Armory+National+Historic+Site%2C+1+Armory+Square%2C+Springfield%2C+MA+01105",
+      "label": "Springfield Armory National Historic Site — 1 Armory Square, Springfield, MA 01105",
+      "learn_more": "https://www.nps.gov/spar/",
+      "learn_more_source": "official"
+    }
+  ],
+  "38": [
+    {
+      "name": "Historic Deerfield",
+      "address": "84 Old Main Street, Deerfield, MA 01342",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Historic+Deerfield%2C+84+Old+Main+Street%2C+Deerfield%2C+MA+01342",
+      "label": "Historic Deerfield — 84 Old Main Street, Deerfield, MA 01342",
+      "learn_more": "https://historic-deerfield.org/",
+      "learn_more_source": "official"
+    }
+  ],
+  "39": [
+    {
+      "name": "Old Sturbridge Village",
+      "address": "1 Old Sturbridge Village Road, Sturbridge, MA 01566",
+      "kind": "street",
+      "url": "https://www.google.com/maps/search/?api=1&query=Old+Sturbridge+Village%2C+1+Old+Sturbridge+Village+Road%2C+Sturbridge%2C+MA+01566",
+      "label": "Old Sturbridge Village — 1 Old Sturbridge Village Road, Sturbridge, MA 01566",
+      "learn_more": "https://www.osv.org/",
+      "learn_more_source": "official"
+    }
+  ]
+}

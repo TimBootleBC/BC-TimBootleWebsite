@@ -1,0 +1,456 @@
+{
+  "vocabulary": [
+    "hiking",
+    "gardens",
+    "history",
+    "museum",
+    "coastal",
+    "walking-tour",
+    "driving-tour",
+    "presidential",
+    "revolutionary-war",
+    "colonial",
+    "pilgrim",
+    "maritime",
+    "day-trip",
+    "overnight"
+  ],
+  "labels": {
+    "hiking": "Hiking",
+    "gardens": "Gardens",
+    "history": "History",
+    "museum": "Museum",
+    "coastal": "Coastal",
+    "walking-tour": "Walking tour",
+    "driving-tour": "Driving tour",
+    "presidential": "Presidential",
+    "revolutionary-war": "Revolutionary War",
+    "colonial": "Colonial",
+    "pilgrim": "Pilgrim",
+    "maritime": "Maritime",
+    "day-trip": "Day trip",
+    "overnight": "Overnight"
+  },
+  "trips": {
+    "1": {
+      "title": "Adams National Historical Park & United First Parish Church",
+      "tags": [
+        "history",
+        "presidential",
+        "revolutionary-war",
+        "gardens",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "adams-national-historical-park-and-united-first-parish-church"
+    },
+    "2": {
+      "title": "Abigail Adams Birthplace & Sylvanus Thayer Birthplace",
+      "tags": [
+        "history",
+        "colonial",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "abigail-adams-birthplace-and-sylvanus-thayer-birthplace"
+    },
+    "3": {
+      "title": "USS Salem & the United States Naval Shipbuilding Museum",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "uss-salem-and-the-united-states-naval-shipbuilding-museum"
+    },
+    "4": {
+      "title": "Old Ship Church & World’s End",
+      "tags": [
+        "history",
+        "colonial",
+        "hiking",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "old-ship-church-and-worlds-end"
+    },
+    "5": {
+      "title": "Hull Lifesaving Museum",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "hull-lifesaving-museum"
+    },
+    "6": {
+      "title": "Fairbanks House",
+      "tags": [
+        "history",
+        "colonial",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "fairbanks-house"
+    },
+    "7": {
+      "title": "John F. Kennedy Presidential Library & Museum",
+      "tags": [
+        "history",
+        "presidential",
+        "museum",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "john-f-kennedy-presidential-library-and-museum"
+    },
+    "8": {
+      "title": "John F. Kennedy National Historic Site",
+      "tags": [
+        "history",
+        "presidential",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "john-f-kennedy-national-historic-site"
+    },
+    "9": {
+      "title": "Dorchester Heights & Fort Independence",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "walking-tour",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "dorchester-heights-and-fort-independence"
+    },
+    "10": {
+      "title": "Old State House & Old South Meeting House",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "museum",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "old-state-house-and-old-south-meeting-house"
+    },
+    "11": {
+      "title": "Paul Revere House & Old North Church",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "colonial",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "paul-revere-house-and-old-north-church"
+    },
+    "12": {
+      "title": "USS Constitution Museum & Bunker Hill Monument",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "maritime",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "uss-constitution-museum-and-bunker-hill-monument"
+    },
+    "13": {
+      "title": "Boston Tea Party Ships & Museum",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "boston-tea-party-ships-and-museum"
+    },
+    "14": {
+      "title": "Museum of African American History & the Black Heritage Trail",
+      "tags": [
+        "history",
+        "museum",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "museum-of-african-american-history-and-the-black-heritage-trail"
+    },
+    "15": {
+      "title": "Longfellow House – Washington’s Headquarters",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "museum",
+        "gardens",
+        "day-trip"
+      ],
+      "slug": "longfellow-house-washingtons-headquarters"
+    },
+    "16": {
+      "title": "Museum of Fine Arts & Isabella Stewart Gardner Museum",
+      "tags": [
+        "museum",
+        "gardens",
+        "day-trip"
+      ],
+      "slug": "museum-of-fine-arts-and-isabella-stewart-gardner-museum"
+    },
+    "17": {
+      "title": "Lexington & Concord: Minute Man National Historical Park",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "driving-tour",
+        "hiking",
+        "day-trip"
+      ],
+      "slug": "lexington-and-concord-minute-man-national-historical-park"
+    },
+    "18": {
+      "title": "Concord: Concord Museum, Orchard House & Walden Pond",
+      "tags": [
+        "history",
+        "museum",
+        "hiking",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "concord-concord-museum-orchard-house-and-walden-pond"
+    },
+    "19": {
+      "title": "Plimoth Patuxet Museums",
+      "tags": [
+        "history",
+        "pilgrim",
+        "colonial",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "plimoth-patuxet-museums"
+    },
+    "20": {
+      "title": "Plymouth Rock, Mayflower II & Pilgrim Hall Museum",
+      "tags": [
+        "history",
+        "pilgrim",
+        "colonial",
+        "museum",
+        "coastal",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "plymouth-rock-mayflower-ii-and-pilgrim-hall-museum"
+    },
+    "21": {
+      "title": "Duxbury: Alden House & Myles Standish Monument",
+      "tags": [
+        "history",
+        "pilgrim",
+        "colonial",
+        "hiking",
+        "day-trip"
+      ],
+      "slug": "duxbury-alden-house-and-myles-standish-monument"
+    },
+    "22": {
+      "title": "Salem Maritime National Historical Park & House of the Seven Gables",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "coastal",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "salem-maritime-national-historical-park-and-house-of-the-seven-gables"
+    },
+    "23": {
+      "title": "Salem 1692: The Witch House & Witch Trials Memorial",
+      "tags": [
+        "history",
+        "colonial",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "salem-1692-the-witch-house-and-witch-trials-memorial"
+    },
+    "24": {
+      "title": "Lowell National Historical Park",
+      "tags": [
+        "history",
+        "museum",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "lowell-national-historical-park"
+    },
+    "25": {
+      "title": "New Bedford Whaling National Historical Park & Whaling Museum",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "new-bedford-whaling-national-historical-park-and-whaling-museum"
+    },
+    "26": {
+      "title": "Battleship Cove",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "battleship-cove"
+    },
+    "27": {
+      "title": "Providence: Roger Williams National Memorial & John Brown House",
+      "tags": [
+        "history",
+        "colonial",
+        "museum",
+        "walking-tour",
+        "day-trip"
+      ],
+      "slug": "providence-roger-williams-national-memorial-and-john-brown-house"
+    },
+    "28": {
+      "title": "Sandwich: Hoxie House, Glass Museum & Heritage Museums",
+      "tags": [
+        "history",
+        "colonial",
+        "museum",
+        "gardens",
+        "day-trip"
+      ],
+      "slug": "sandwich-hoxie-house-glass-museum-and-heritage-museums"
+    },
+    "29": {
+      "title": "Hyannis: JFK Hyannis Museum & Cape Cod Maritime Museum",
+      "tags": [
+        "history",
+        "presidential",
+        "maritime",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "hyannis-jfk-hyannis-museum-and-cape-cod-maritime-museum"
+    },
+    "30": {
+      "title": "Custom House Maritime Museum",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "colonial",
+        "maritime",
+        "museum",
+        "day-trip"
+      ],
+      "slug": "custom-house-maritime-museum"
+    },
+    "31": {
+      "title": "Gloucester: Cape Ann Museum & Hammond Castle",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "coastal",
+        "day-trip"
+      ],
+      "slug": "gloucester-cape-ann-museum-and-hammond-castle"
+    },
+    "32": {
+      "title": "Touro Synagogue & Fort Adams",
+      "tags": [
+        "history",
+        "colonial",
+        "coastal",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "touro-synagogue-and-fort-adams"
+    },
+    "33": {
+      "title": "Mystic Seaport Museum",
+      "tags": [
+        "history",
+        "maritime",
+        "museum",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "mystic-seaport-museum"
+    },
+    "34": {
+      "title": "Submarine Force Museum & Fort Griswold Battlefield",
+      "tags": [
+        "history",
+        "revolutionary-war",
+        "maritime",
+        "museum",
+        "overnight"
+      ],
+      "slug": "submarine-force-museum-and-fort-griswold-battlefield"
+    },
+    "35": {
+      "title": "Pilgrim Monument & Provincetown Museum",
+      "tags": [
+        "history",
+        "pilgrim",
+        "museum",
+        "coastal",
+        "overnight"
+      ],
+      "slug": "pilgrim-monument-and-provincetown-museum"
+    },
+    "36": {
+      "title": "Strawbery Banke Museum",
+      "tags": [
+        "history",
+        "museum",
+        "gardens",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "strawbery-banke-museum"
+    },
+    "37": {
+      "title": "Springfield Armory National Historic Site",
+      "tags": [
+        "history",
+        "museum",
+        "overnight"
+      ],
+      "slug": "springfield-armory-national-historic-site"
+    },
+    "38": {
+      "title": "Historic Deerfield",
+      "tags": [
+        "history",
+        "museum",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "historic-deerfield"
+    },
+    "39": {
+      "title": "Old Sturbridge Village",
+      "tags": [
+        "history",
+        "museum",
+        "walking-tour",
+        "overnight"
+      ],
+      "slug": "old-sturbridge-village"
+    }
+  }
+}
